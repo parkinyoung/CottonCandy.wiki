@@ -29,3 +29,5 @@ java -version
 자바 개발을 처음 접했거나 스프링 부트를 시험하기를 원한다면 먼저 스프링 부트 CLI를 시도해보십시오. 그렇지 않으면 고전적인 설치 지침을 읽으십시오.
 
 ★ Java 1.6으로도 사용할 수 있지만 되도록 최신버전을 쓰도록 하자.
+
+#### 10.1 Installation instructions for the Java developer
