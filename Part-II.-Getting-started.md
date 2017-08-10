@@ -17,5 +17,6 @@ Spring Boot를 사용하여 'java -jar' 또는보다 전통적인 war 배포를 
 
 #### 9.1 Servlet containers
 ```
-Tomcat 8(Java 7+), Tomcat 7(Java 6+), Jetty 9.3(Java 8+), Jetty 9.2(Java 7+), Jetty 8(Java 6+), Undertow 1.3(Java 7+)
+Tomcat 8(Java 7+), Tomcat 7(Java 6+)
+Jetty 9.3(Java 8+), Jetty 9.2(Java 7+), Jetty 8(Java 6+), Undertow 1.3(Java 7+)
 ```
