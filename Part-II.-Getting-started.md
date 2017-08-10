@@ -31,3 +31,4 @@ java -version
 ★ Java 1.6으로도 사용할 수 있지만 되도록 최신버전을 쓰도록 하자.
 
 #### 10.1 Installation instructions for the Java developer
+Spring 부트는 표준 Java 라이브러리와 같은 방법으로 사용할 수 있습니다. classpath에 적절한 spring-boot - *. jar 파일을 포함하기 만하면됩니다. 스프링 부트는 특별한 도구 통합을 필요로하지 않으므로 IDE 또는 텍스트 편집기를 사용할 수 있습니다. Spring Boot 애플리케이션에는 특별한 것이 없으므로 다른 Java 프로그램처럼 실행하고 디버깅 할 수 있습니다.
