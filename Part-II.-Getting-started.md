@@ -10,3 +10,7 @@ Spring Boot를 사용하여 'java -jar' 또는보다 전통적인 war 배포를 
 * 독창적 인 태도로 의견을 말하고, 하지만 요구 사항이 논점에서 벗어나기 시작하면 고려하지 않음.
 * 대규모 프로젝트 (예 : 임베디드 서버, 보안, 메트릭, 상태 확인, 외부화 된 구성)에 공통적인 다양한 비 기능을 제공.
 * 코드 생성이나 XML 구성에 대한 요구사항이 없음.
+
+### 9. System Requirements
+요구조건(Spring Boot 1.5.6 RELEASE) : Java7, Spring Framwork 4.3.10.RELEASE, Maven 3.2, Gradle 2.9
+부가적인 설정을 추가하면 Java6에서도 사용가능
