@@ -20,3 +20,10 @@ Spring Boot를 사용하여 'java -jar' 또는보다 전통적인 war 배포를 
 Tomcat 8(Java 7+), Tomcat 7(Java 6+)
 Jetty 9.3(Java 8+), Jetty 9.2(Java 7+), Jetty 8(Java 6+), Undertow 1.3(Java 7+)
 ```
+
+### 10. Installing Spring Boot
+스프링 부트는 고전적인 Java 개발 도구와 함께 사용하거나 명령 줄 도구로 설치할 수 있습니다. 그럼에도 불구하고 Java SDK v1.6 이상이 필요합니다. 시작하기 전에 현재 Java 설치를 확인해야합니다.
+```
+java -version
+```
+자바 개발을 처음 접했거나 스프링 부트를 시험하기를 원한다면 먼저 스프링 부트 CLI를 시도해보십시오. 그렇지 않으면 고전적인 설치 지침을 읽으십시오.
