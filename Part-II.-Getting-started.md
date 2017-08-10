@@ -34,3 +34,9 @@ java -version
 Spring 부트는 표준 Java 라이브러리와 같은 방법으로 사용할 수 있습니다. classpath에 적절한 spring-boot - *. jar 파일을 포함하기 만하면됩니다. 스프링 부트는 특별한 도구 통합을 필요로하지 않으므로 IDE 또는 텍스트 편집기를 사용할 수 있습니다. Spring Boot 애플리케이션에는 특별한 것이 없으므로 다른 Java 프로그램처럼 실행하고 디버깅 할 수 있습니다.
 
 Spring Boot jar를 복사 할 수는 있지만 종속성 관리를 지원하는 빌드 도구 (예 : Maven 또는 Gradle)를 사용하는 것이 좋습니다.
+
+##### 10.1.1 Maven installation
+
+Spring Boot는 Apache Maven 3.2 이상과 호환됩니다. Maven을 아직 설치하지 않았다면 maven.apache.org의 지침을 따를 수 있습니다.
+
+★ 많은 운영 체제에서 Maven은 패키지 매니저를 통해 설치할 수 있습니다. OSX Homebrew 사용자라면 brew install maven을 사용해보십시오. 우분투 사용자는 sudo apt-get install을 실행할 수 있습니다.
