@@ -1,1 +1,1 @@
-Welcome to the CottonCandy wiki!
+Welcome to the Slog wiki!
