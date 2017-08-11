@@ -22,3 +22,17 @@ InputStream inputStream = Resources.getResourceAsStream(resource);
 SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(inputStream);
 ```
 Config 파일을 읽어 가져와서 SqlSessionFactoryBuilder 를 통해서 SqlSessionFactory 인스턴스를 생성해서 사용함.
+
+[설정을 Xml을 사용하는 방식]
+```
+ 
+```
+[설정을 Java를 사용하는 방식]
+```
+DataSource dataSource = BlogDataSourceFactory.getBlogDataSource();
+TransactionFactory transactionFactory = new JdbcTransactionFactory();
+Environment environment = new Environment("development", transactionFactory, dataSource);
+Configuration configuration = new Configuration(environment);
+configuration.addMapper(BlogMapper.class);
+SqlSessionFactory sqlSessionFactory = new SqlSessionFactoryBuilder().build(configuration);
+```
