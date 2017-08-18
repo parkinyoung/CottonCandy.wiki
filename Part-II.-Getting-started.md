@@ -156,3 +156,17 @@ dependencies {
     testCompile("org.springframework.boot:spring-boot-starter-test")
 }
 ```
+
+#### 10.2 Installing the Spring Boot CLI
+
+Spring Boot CLI는 Spring을 사용하여 신속하게 프로토 타입을 작성하려는 경우 사용할 수있는 명령 행 도구입니다. 그것은 Groovy 스크립트를 실행할 수 있도록합니다. 즉, 코드가 그리 많지 않은 익숙한 Java 형식의 구문을 사용합니다.
+
+Spring Boot로 작업하기 위해 CLI를 사용할 필요는 없지만 Spring 애플리케이션을 지상에서 꺼내는 가장 빠른 방법입니다.
+
+##### 10.2.1 Manual installation
+
+Spring 소프트웨어 저장소에서 Spring CLI 배포본을 다운로드 할 수있다.
+* [spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin.zip](http://repo.spring.io/snapshot/org/springframework/boot/spring-boot-cli/2.0.0.BUILD-SNAPSHOT/spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin.zip)
+* [spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin.tar.gz](http://repo.spring.io/snapshot/org/springframework/boot/spring-boot-cli/2.0.0.BUILD-SNAPSHOT/spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin.tar.gz)
+
+다운로드가 끝나면 압축을 푼 보관 파일에서 INSTALL.txt 지침을 따릅니다. 요약하면 .zip 파일의 bin / 디렉토리에 스프링 스크립트 (Windows 용 spring.bat)가 있거나 .jar 파일과 함께 java -jar를 사용할 수 있습니다 (이 스크립트는 클래스 경로 가 올바르게 설정되어 있는지 확인하십시오).
