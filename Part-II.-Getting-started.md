@@ -108,3 +108,5 @@ Spring Boot는 Apache Maven 3.2 이상과 호환됩니다. Maven을 아직 설�
 ```
 
 ★ pring-boot-startter-parent는 Spring Boot를 사용하는 좋은 방법이지만, 항상 적합한 것은 아닙니다. 때로는 다른 상위 POM에서 상속해야 할 수도 있고, 기본 설정이 마음에 들지 않을 수도 있습니다. 가져 오기 범위를 사용하는 대체 솔루션은 13.2.2 절. "부모 POM없이 스프링 부트 사용"을 참조하십시오.
+
+##### 10.1.1 Gradle installation
