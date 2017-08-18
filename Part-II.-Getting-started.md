@@ -40,3 +40,6 @@ Spring Boot jar를 복사 할 수는 있지만 종속성 관리를 지원하는 
 Spring Boot는 Apache Maven 3.2 이상과 호환됩니다. Maven을 아직 설치하지 않았다면 maven.apache.org의 지침을 따를 수 있습니다.
 
 ★ 많은 운영 체제에서 Maven은 패키지 매니저를 통해 설치할 수 있습니다. OSX Homebrew 사용자라면 brew install maven을 사용해보십시오. 우분투 사용자는 sudo apt-get install을 실행할 수 있습니다.
+
+
+스프링 부트 의존성은 org.springframework.boot groupId를 사용합니다. 일반적으로 Maven POM 파일은 spring-boot-startter-parent 프로젝트를 상속 받아 종속성을 하나 이상의 "Starters"에 선언합니다. Spring Boot는 또한 실행 가능한 jar를 생성하기위한 선택적인 Maven 플러그인을 제공합니다.
