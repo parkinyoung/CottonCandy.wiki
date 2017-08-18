@@ -110,3 +110,19 @@ Spring Boot는 Apache Maven 3.2 이상과 호환됩니다. Maven을 아직 설�
 ★ pring-boot-startter-parent는 Spring Boot를 사용하는 좋은 방법이지만, 항상 적합한 것은 아닙니다. 때로는 다른 상위 POM에서 상속해야 할 수도 있고, 기본 설정이 마음에 들지 않을 수도 있습니다. 가져 오기 범위를 사용하는 대체 솔루션은 13.2.2 절. "부모 POM없이 스프링 부트 사용"을 참조하십시오.
 
 ##### 10.1.1 Gradle installation
+
+Spring Boot는 Gradle 4와 호환됩니다. 아직 Gradle이 설치되어 있지 않은 경우 www.gradle.org/의 지침을 따르십시오.
+
+Spring Boot 의존성은 org.springframework.boot 그룹을 사용하여 선언 할 수있다. 일반적으로 프로젝트는 종속성을 하나 이상의 "시작"으로 선언합니다. Spring Boot는 의존성 선언을 단순화하고 실행 가능한 jar를 생성하는 데 사용할 수있는 유용한 Gradle 플러그인을 제공합니다.
+
+```
+<<Gradle Wrapper>>
+
+Gradle Wrapper는 프로젝트를 구축해야 할 때 Gradle을 "획득"하는 좋은 방법을 제공합니다. 
+빌드 프로세스를 시작하기 위해 코드와 함께 커밋하는 작은 스크립트 및 라이브러리입니다. 
+자세한 내용은 docs.gradle.org/4.0.2/userguide/gradle_wrapper.html을 참조하십시오
+```
+다음은 일반적인 build.gradle 파일입니다.
+
+```
+```
