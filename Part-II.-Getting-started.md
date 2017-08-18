@@ -170,3 +170,96 @@ Spring 소프트웨어 저장소에서 Spring CLI 배포본을 다운로드 할 
 * [spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin.tar.gz](http://repo.spring.io/snapshot/org/springframework/boot/spring-boot-cli/2.0.0.BUILD-SNAPSHOT/spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin.tar.gz)
 
 다운로드가 끝나면 압축을 푼 보관 파일에서 INSTALL.txt 지침을 따릅니다. 요약하면 .zip 파일의 bin / 디렉토리에 스프링 스크립트 (Windows 용 spring.bat)가 있거나 .jar 파일과 함께 java -jar를 사용할 수 있습니다 (이 스크립트는 클래스 경로 가 올바르게 설정되어 있는지 확인하십시오).
+
+##### 10.2.2 Installation with SDKMAN!
+
+SDKMAN! (The Software Development Kit Manager)는 Groovy 및 Spring Boot CLI를 포함한 다양한 바이너리 SDK의 여러 버전을 관리하는 데 사용할 수 있습니다. SDKMAN을 구입하십시오! sdkman.io에서 Spring Boot를 설치하십시오.
+
+```
+$ sdk install springboot
+$ spring --version
+Spring Boot v2.0.0.BUILD-SNAPSHOT
+```
+
+CLI 기능을 개발하고 방금 만든 버전에 쉽게 액세스하려면 다음 추가 지침을 따르십시오.
+
+```
+$ sdk install springboot dev /path/to/spring-boot/spring-boot-cli/target/spring-boot-cli-2.0.0.BUILD-SNAPSHOT-bin/spring-2.0.0.BUILD-SNAPSHOT/
+$ sdk default springboot dev
+$ spring --version
+Spring CLI v2.0.0.BUILD-SNAPSHOT
+```
+이렇게하면 dev 인스턴스라는 스프링의 로컬 인스턴스가 설치됩니다. 그것은 당신의 타겟 빌드 위치를 가르키므로 스프링 부트를 재 빌드 할 때마다 스프링이 최신 상태가됩니다.
+
+```
+$ sdk ls springboot
+
+================================================================================
+Available Springboot Versions
+================================================================================
+> + dev
+* 2.0.0.BUILD-SNAPSHOT
+
+================================================================================
++ - local version
+* - installed
+> - currently in use
+================================================================================
+```
+
+##### 10.2.3 OSX Homebrew installation
+
+Mac을 사용하고 Homebrew를 사용하는 경우 Spring 부팅 CLI를 설치하기 위해 필요한 모든 작업은 다음과 같습니다.
+```
+$ brew tap pivotal/tap
+$ brew install springboot
+```
+
+Homebrew는 / usr / local / bin에 spring을 설치합니다.
+
+##### 10.2.4 MacPorts installation
+
+Mac을 사용하고 MacPorts를 사용하는 경우 Spring Boot CLI를 설치하기 위해해야 ​​할 일은 다음과 같습니다.
+```
+$ sudo port install spring-boot-cli
+```
+##### 10.2.5 Command-line completion
+
+Spring Boot CLI는 BASH 및 zsh 쉘에 대한 명령 완료를 제공하는 스크립트와 함께 제공됩니다. 임의의 쉘에서 스크립트 (spring이라고도 함)를 제공하거나 개인용 또는 시스템 전체 bash 완료 초기화에 넣을 수 있습니다. 데비안 시스템에서 시스템 전체의 스크립트는 / shell-completion / bash에 있고 그 디렉토리의 모든 스크립트는 새로운 쉘이 시작될 때 실행됩니다. 수동으로 스크립트를 실행하려면 다음과 같이하십시오. SDKMAN을 사용하여 설치 한 경우!
+
+```
+$ . ~/.sdkman/candidates/springboot/current/shell-completion/bash/spring
+$ spring <HIT TAB HERE>
+  grab  help  jar  run  test  version
+```
+
+##### 10.2.6 Quick start Spring CLI example
+
+다음은 설치를 테스트하는 데 사용할 수있는 아주 간단한 웹 응용 프로그램입니다. app.groovy라는 파일을 만듭니다.
+```java
+@RestController
+class ThisWillActuallyRun {
+
+    @RequestMapping("/")
+    String home() {
+        "Hello World!"
+    }
+
+}
+```
+
+그런 다음 쉘에서 간단히 실행하십시오
+```
+$ spring run app.groovy
+```
+
+즐겨 찾는 웹 브라우저에서 localhost : 8080을 열면 다음과 같은 결과가 출력됩니다.
+```
+Hello World!
+```
+
+#### 10.3 Upgrading from an earlier version of Spring Boot
+
+스프링 부트의 이전 버전에서 업그레이드하는 경우 프로젝트 위키에서 호스팅되는 "릴리스 노트"를 확인하십시오. 업그레이드 지침은 각 릴리스의 "새롭고 주목할만한"기능 목록과 함께 제공됩니다.
+
+기존 CLI 설치를 업그레이드하려면 해당 패키지 관리자 명령 (예 : brew upgrade)을 사용하거나 CLI를 수동으로 설치 한 경우 PATH 환경 변수를 업데이트하여 이전 참조를 제거하는 것을 기억하는 표준 지침을 따르십시오.
