@@ -116,7 +116,7 @@ Spring Boot는 Gradle 4와 호환됩니다. 아직 Gradle이 설치되어 있지
 Spring Boot 의존성은 org.springframework.boot 그룹을 사용하여 선언 할 수있다. 일반적으로 프로젝트는 종속성을 하나 이상의 "시작"으로 선언합니다. Spring Boot는 의존성 선언을 단순화하고 실행 가능한 jar를 생성하는 데 사용할 수있는 유용한 Gradle 플러그인을 제공합니다.
 
 ```
-<<Gradle Wrapper>>
+★ Gradle Wrapper
 
 Gradle Wrapper는 프로젝트를 구축해야 할 때 Gradle을 "획득"하는 좋은 방법을 제공합니다. 
 빌드 프로세스를 시작하기 위해 코드와 함께 커밋하는 작은 스크립트 및 라이브러리입니다. 
