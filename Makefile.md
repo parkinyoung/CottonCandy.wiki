@@ -1,0 +1,1 @@
+[Makefile 관련 설명](https://wiki.kldp.org/wiki.php/DocbookSgml/Autotools-KLDP)
