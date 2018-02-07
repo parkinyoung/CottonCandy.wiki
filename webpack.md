@@ -1,1 +1,1 @@
-"GitHub":https://github.com/
+[PinPoint 설치](http://chomman.github.io/blog/node.js/programming/yeoman/npm-%EC%86%8C%EA%B0%9C%EC%99%80-%EC%84%A4%EC%B9%98/)
