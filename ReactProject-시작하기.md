@@ -42,3 +42,9 @@
   }
 }
 ```
+
+### 4. intellij JSX 문법 설정
+```
+ 1. File > Settings > Lanuages & Frameworks > JavaScript 
+ 2. javaScript language Version : React JSX로 변경
+``` 
