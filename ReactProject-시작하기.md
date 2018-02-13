@@ -1,7 +1,4 @@
-### 1. npm 설치
-```
-  1. 
-```
+### 1. [npm 설치](https://nodejs.org/en/download/)
 
 ### 2. node 서버 구성
 ```
