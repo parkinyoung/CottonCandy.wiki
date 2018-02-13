@@ -13,12 +13,14 @@
 
 ### 3. componentDidMount : 최초로 컴포넌트가 DOM으로 렌더링 된 후 실행
 ```
- 1. 컴포넌트가 DOM 위에 만들어지기 전에 실행된다.
- 2. DOM을 접근할수없다(렌더링 전에 실행되는 함수기 때문)
+ 1. 첫 렌더링을 마치고 실행됨
+ 2. 다른 자바스크립트 프레임워크 연동 및 setTimeout, setInternal, Ajax 사용가능
+ 3. DOM에 접근할 수 있음
 ```
 
-### 3. componentDidMount : 최초로 컴포넌트가 DOM으로 렌더링 되기전 실행
+### 4. componentWillReceiveProps : props를 받을 때 실행
 ```
- 1. 컴포넌트가 DOM 위에 만들어지기 전에 실행된다.
- 2. DOM을 접근할수없다(렌더링 전에 실행되는 함수기 때문)
+ 1. props를 받을 때 실행
+ 2. props에 따라 state를 업데이트 할 때 사용하면 유용(EX.props.gender='male' state.gender='M')
+ 3. setState({}) 사용가능
 ```
