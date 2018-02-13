@@ -9,4 +9,5 @@
 ```
  1. localStorage.lastname = "Park"
  2. localStorage.setItem("lastname","Park")
+ 3. localStorage.clear()
 ```
