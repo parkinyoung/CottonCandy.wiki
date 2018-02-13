@@ -24,3 +24,9 @@
  2. props에 따라 state를 업데이트 할 때 사용하면 유용(EX.props.gender='male' state.gender='M')
  3. setState({}) 사용가능
 ```
+
+### 5. shouldComponentUpdate(nextProps, nextState) : props/state 가 변경되었을 때 리렌더링 결정 함수(return true/false)
+```
+ 1. 실제로 사용 할 때는 필요한 비교를 하고 값을 반환해야 한다
+ 2. JSON.stringify를 사용하면 Object를 쉽게 비교가능
+```
