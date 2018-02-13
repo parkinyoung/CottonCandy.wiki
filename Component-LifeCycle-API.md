@@ -36,7 +36,7 @@
  1. this.setState({}) 사용금지, 무한루프
 ```
 
-### 7. conponentDidUpdate(nextProps, nextState) : 컴포넌트가 업데이트 후에 호출
+### 7. conponentDidUpdate(prevProps, prevState) : 컴포넌트가 업데이트 후에 호출
 ```
  1. this.setState({}) 사용금지, 무한루프
 ```
