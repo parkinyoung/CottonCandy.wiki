@@ -8,12 +8,18 @@
 #### 2) 역할
 * 바이너리 코드 읽고, 검증하고, 실행
 
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/JvmSpec7.png" width="600" height="400"></img>
 ### 2. JRE(Java Runtime Environment : 자바실행환경)
 #### 1) 특징
 * 물리적으로 존재하는 JVM을 구현하는 역할
 * JVM이 Class 파일을 실행하기 위해 필요한 라이브러리 파일을 가지고 있음
 * JVM + 자바 클래스 라이브러리
+### 2-1. 자바 클래스 로더
+#### 1) 특징
+* 자바 클래스 로더는 라이브러리를 위치시키고 내용물을 읽으며 라이브러리들 안에 포함된 클래스들을 읽는 역할을 함
+* 
+
 
 ### 3. JDK(Java Development Kit : 자바개발도구)
 #### 1) 특징
