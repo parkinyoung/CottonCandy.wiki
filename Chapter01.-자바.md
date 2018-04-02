@@ -8,7 +8,7 @@
 #### 2) 역할
 * 바이너리 코드 읽고, 검증하고, 실행
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/JvmSpec7.png" width="450" height="300"></img>
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/JvmSpec7.png" width="600" height="400"></img>
 ### 2. JRE(Java Runtime Environment : 자바실행환경)
 #### 1) 특징
 * 물리적으로 존재하는 JVM을 구현하는 역할
