@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/8326293/38185833-f0f4efca-368a-11e8-8d48-4558b7b83a58.png" width="450" height="300"></img>
+<img src="http://alexvolov.com/wp-content/uploads/2015/03/java_hier_1.png" width="450" height="200"></img>
 
 ### 1. JVM(Java Virtual Machine : 자바가상머신)
 #### 1) 특징
