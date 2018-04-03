@@ -16,7 +16,7 @@
 * JVM이 Class 파일을 실행하기 위해 필요한 라이브러리 파일을 가지고 있음
 * JVM + 자바 클래스 라이브러리
 
-<img src="http://cfile3.uf.tistory.com/image/2160F24D58E0D317361D71" width="400" height="600"></img>
+<img src="http://cfile3.uf.tistory.com/image/2160F24D58E0D317361D71" width="300" height="350"></img>
 ### 2-1. 자바 클래스 로더
 #### 1) 특징
 * 자바 클래스 로더는 라이브러리를 위치시키고 내용물을 읽으며 라이브러리들 안에 포함된 클래스들을 메모리에 올리는 역할을 함
