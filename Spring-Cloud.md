@@ -1,0 +1,1 @@
+https://medium.com/@logan.81k/spring-boot-cloud-eureka-server-and-client-b6e86d5217a4
