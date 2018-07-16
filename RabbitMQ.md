@@ -8,6 +8,7 @@
 * rabbitMQ 설정 확인 명령어 : rabbitmqctl environment : [MQ기본설정](https://www.rabbitmq.com/configure.html#config-items)
 
 ## RabbitMQ 용어설명
+### Simplest MQ
 * Publisher(sender) : 메시지 생산자, RabbitMQ에 메세지를 보내는 주체
 * Consumer(receiver) : 메시지 소비자, RabbitMQ에서 메서지를 가져가는 주체
 ```
