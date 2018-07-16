@@ -105,3 +105,4 @@ channel.basicPublish("", "task_queue",
             message.getBytes());
 ```
 * messageType이 MessageProperties.PERSISTENT_TEXT_PLAIN으로 변경
+## Publish/Subscribe
