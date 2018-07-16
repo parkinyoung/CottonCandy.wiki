@@ -35,4 +35,19 @@ System.out.println(" [x] Sent '" + message + "'");
     * 메세지는 Byte[] 
 ### Reciver
 * Consumer(receiver) : 메시지 소비자, RabbitMQ에서 보낸 메세지를 소비하는 주체
+```java
+import com.rabbitmq.client.ConnectionFactory;
+import com.rabbitmq.client.Connection;
+import com.rabbitmq.client.Channel;
+import com.rabbitmq.client.Consumer;
+import com.rabbitmq.client.DefaultConsumer;
+```
+```java
+ConnectionFactory factory = new ConnectionFactory();
+factory.setHost("localhost");
+Connection connection = factory.newConnection();
+Channel channel = connection.createChannel();
 
+channel.queueDeclare(QUEUE_NAME, false, false, false, null);
+System.out.println(" [*] Waiting for messages. To exit press CTRL+C");
+```
