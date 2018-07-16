@@ -111,6 +111,7 @@ channel.basicPublish("", "task_queue",
 * RabbitMQ의 중점적인 생각은 Publisher가 직접 Queue로 메세지를 전달하지 못하게 하는것
 * Publisher가 메세지를 어느 Queue로 보내야하는지 알필요가 없음
 * 중간에 exchange라는 단계를 두어서 Publisher는 exchange에게 전달
+* message가 어떻게 다루어져야할지는 exchange type에 의해서 결정됨
 ### Exchange Types
-#### direct
-* 
+#### fanout
+* exchage가 알고 있는 모든 Queue에게 메세지를 전달
