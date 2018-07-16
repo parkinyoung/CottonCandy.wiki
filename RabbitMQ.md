@@ -64,3 +64,5 @@ channel.basicConsume(QUEUE_NAME, true, consumer);
 ```
 * Consumer(receiver) : 메시지 소비자, RabbitMQ에서 보낸 메세지를 소비하는 주체
     * consumer가 특정 Queue를 사용하기 전에 만들어져 있어야 사용가능하므로 늘 선언 후 사용
+## Work Queues
+### * 어떤 무거운 작업이 완료되기 전에 다음 메세지를 전송
