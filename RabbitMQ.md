@@ -115,3 +115,12 @@ channel.basicPublish("", "task_queue",
 ### Exchange Types
 #### fanout
 * exchage가 알고 있는 모든 Queue에게 메세지를 전달
+```java
+channel.basicPublish( "logs", "", null, message.getBytes());
+```
+### temporary queues
+* producer/consumer 사이에 Queue 이름은 매우 중요한것
+* 로그 시스템을 만들때, 일부로그가 아니라 전체로그를 필요로하며, 과거가 아니라 현재의 로그를 요함
+* RabbitMQ 에 붙을때 Queue는 refresh 되어야함, Queue 이름 자체를 랜덤으로 짓는것이 좋음.
+* consumer와 queue가 끊어진다면 자동적으로 queue는 삭제되어야함.
+
