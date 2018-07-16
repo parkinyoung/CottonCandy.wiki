@@ -10,7 +10,6 @@
 # RabbitMQ 용어설명
 ## Simplest MQ
 ### Sender
-* Publisher(sender) : 메시지 생산자, RabbitMQ에 메세지를 보내는 주체
 ```java
 import com.rabbitmq.client.ConnectionFactory;
 import com.rabbitmq.client.Connection;
@@ -22,6 +21,7 @@ factory.setHost("localhost");
 Connection connection = factory.newConnection();
 Channel channel = connection.createChannel();
 ```
+* Publisher(sender) : 메시지 생산자, RabbitMQ에 메세지를 보내는 주체
 * Connection : socket connection, 인증, three-hand-shaking  
 * Channel : connection이 이루어진 다음에 실질적으로 통과할 Channel을 생성(rabbitMQ의 대부분 API 여깃음)
 ```java
@@ -34,7 +34,6 @@ System.out.println(" [x] Sent '" + message + "'");
     * Queue는 없는 것만 생성됨
     * 메세지는 Byte[] 
 ### Reciver
-* Consumer(receiver) : 메시지 소비자, RabbitMQ에서 보낸 메세지를 소비하는 주체
 ```java
 import com.rabbitmq.client.ConnectionFactory;
 import com.rabbitmq.client.Connection;
@@ -51,4 +50,5 @@ Channel channel = connection.createChannel();
 channel.queueDeclare(QUEUE_NAME, false, false, false, null);
 System.out.println(" [*] Waiting for messages. To exit press CTRL+C");
 ```
+* Consumer(receiver) : 메시지 소비자, RabbitMQ에서 보낸 메세지를 소비하는 주체
     * consumer가 특정 Queue를 사용하기 전에 만들어져 있어야 사용가능하므로 늘 선언 후 사용
