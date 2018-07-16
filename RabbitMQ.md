@@ -51,3 +51,4 @@ Channel channel = connection.createChannel();
 channel.queueDeclare(QUEUE_NAME, false, false, false, null);
 System.out.println(" [*] Waiting for messages. To exit press CTRL+C");
 ```
+    * consumer가 특정 Queue를 사용하기 전에 만들어져 있어야 사용가능하므로 늘 선언 후 사용
