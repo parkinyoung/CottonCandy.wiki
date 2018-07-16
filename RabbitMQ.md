@@ -7,7 +7,7 @@
 * Runtime Parameters and Policies : 런타임도중 exchages, queues등 변경할수 있음. MQ management에서 관리가능
 * rabbitMQ 설정 확인 명령어 : rabbitmqctl environment : [MQ기본설정](https://www.rabbitmq.com/configure.html#config-items)
 
-### RabbitMQ 용어설명
+## RabbitMQ 용어설명
 * Publisher(sender) : 메시지 생산자, RabbitMQ에 메세지를 보내는 주체
 * Consumer(receiver) : 메시지 소비자, RabbitMQ에서 메서지를 가져가는 주체
 * Connection : socket connection, 인증, three-hand-shaking  
