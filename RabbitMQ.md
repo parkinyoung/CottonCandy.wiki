@@ -1,5 +1,5 @@
-### RabbitMQ 설정
-RabbitMQ Management > Paths 에 있는 경로들이 설정관련 파일
+## RabbitMQ 설정
+### RabbitMQ Management > Paths 에 있는 경로들이 설정관련 파일
 * Config file : TLS, 네트워크(TCP listeners), 인증, 메시지 저장소 세팅, 리소스 제약사항(알람)
 * 환경변수 : node name, file/directory location
 * rabbitmqctl : rabbitMQ CLI tool
