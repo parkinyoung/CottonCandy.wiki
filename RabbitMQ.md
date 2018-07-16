@@ -107,3 +107,6 @@ channel.basicPublish("", "task_queue",
 * messageType이 MessageProperties.PERSISTENT_TEXT_PLAIN으로 변경
 ## Publish/Subscribe
 * Sender가 Queue에 넣은 메세지를 해당 Queue를 구독중인 모든 Subscriber(consumer)에게 전달
+### Exchanges
+* RabbitMQ의 중점적인 생각은 Publisher가 직접 Queue로 메세지를 전달하지 못하게 하는것.
+* Publisher가 메세지를 어느 Queue로 보내야하는지 알필요가 없다.
