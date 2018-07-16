@@ -50,5 +50,17 @@ Channel channel = connection.createChannel();
 channel.queueDeclare(QUEUE_NAME, false, false, false, null);
 System.out.println(" [*] Waiting for messages. To exit press CTRL+C");
 ```
+```java
+Consumer consumer = new DefaultConsumer(channel) {
+  @Override // Callback 함수
+  public void handleDelivery(String consumerTag, Envelope envelope,
+                             AMQP.BasicProperties properties, byte[] body)
+      throws IOException {
+    String message = new String(body, "UTF-8");
+    System.out.println(" [x] Received '" + message + "'");
+  }
+};
+channel.basicConsume(QUEUE_NAME, true, consumer);
+```
 * Consumer(receiver) : 메시지 소비자, RabbitMQ에서 보낸 메세지를 소비하는 주체
     * consumer가 특정 Queue를 사용하기 전에 만들어져 있어야 사용가능하므로 늘 선언 후 사용
