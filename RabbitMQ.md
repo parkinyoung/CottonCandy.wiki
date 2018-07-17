@@ -116,6 +116,7 @@ channel.basicPublish("", "task_queue",
 ### Exchange Types
 #### fanout
 * exchage가 알고 있는 모든 Queue에게 메세지를 전달
+* routing key를 무시
 ```java
 channel.basicPublish( "logs", "", null, message.getBytes());
 ```
@@ -134,4 +135,4 @@ channel.queueBind(queueName, "logs", "");
 ```
 * Queue 랑 exchage를 생성했다면, 이 둘을 연결하는 과정이 필요하고 이걸 binding이라고 함.
 ### putting it all together
-
+* publisher는 메세지를 exchage에 전달할때, 라우팅키를 전달함.
