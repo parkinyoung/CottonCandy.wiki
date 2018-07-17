@@ -120,6 +120,11 @@ channel.basicPublish("", "task_queue",
 ```java
 channel.basicPublish( "logs", "", null, message.getBytes());
 ```
+#### direct
+![](https://www.rabbitmq.com/img/tutorials/direct-exchange.png)
+![](https://www.rabbitmq.com/img/tutorials/direct-exchange-multiple.png)
+* routing key값이랑 정확이 일치하는 Queue로 메시지전달
+
 ### temporary queues
 * producer/consumer 사이에 Queue 이름은 매우 중요한것
 * 로그 시스템을 만들때, 일부로그가 아니라 전체로그를 필요로하며, 과거가 아니라 현재의 로그를 요함
