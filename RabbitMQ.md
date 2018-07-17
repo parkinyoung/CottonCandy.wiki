@@ -138,3 +138,4 @@ channel.queueBind(queueName, "logs", "");
 * publisher는 메세지를 exchage에 전달할때, 라우팅키를 전달함.
 * channel 연결까지 후에, exchange, queue를 연결하는것은 존재하지않는 exchange에 대한 조회를 막기위함???먼말.. ㅠㅜ
 * exchage가 아직 Queue 바인딩 되기전에 들어온 데이터들은 안전하게 날리는 방법이 있음.
+![](http://corecode.pe.kr/img/2018_02_04/image0.png)
