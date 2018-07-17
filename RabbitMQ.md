@@ -127,4 +127,11 @@ channel.basicPublish( "logs", "", null, message.getBytes());
 ```java
 String queueName = channel.queueDeclare().getQueue();
 ```
-* 
+* 랜덤한 Queue이름을 생성(지속적이지 않고, 배타적이고, 자동삭제되는 것)
+### bindings
+```java
+channel.queueBind(queueName, "logs", "");
+```
+* Queue 랑 exchage를 생성했다면, 이 둘을 연결하는 과정이 필요하고 이걸 binding이라고 함.
+### putting it all together
+
