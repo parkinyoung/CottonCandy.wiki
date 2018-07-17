@@ -9,6 +9,7 @@
 
 # RabbitMQ 용어설명
 ## Simplest MQ
+![](https://www.rabbitmq.com/img/tutorials/python-one.png)
 ### Sender
 ```java
 import com.rabbitmq.client.ConnectionFactory;
