@@ -136,3 +136,5 @@ channel.queueBind(queueName, "logs", "");
 * Queue 랑 exchage를 생성했다면, 이 둘을 연결하는 과정이 필요하고 이걸 binding이라고 함.
 ### putting it all together
 * publisher는 메세지를 exchage에 전달할때, 라우팅키를 전달함.
+* channel 연결까지 후에, exchange, queue를 연결하는것은 존재하지않는 exchange에 대한 조회를 막기위함???먼말.. ㅠㅜ
+* exchage가 아직 Queue 바인딩 되기전에 들어온 데이터들은 안전하게 날리는 방법이 있음.
