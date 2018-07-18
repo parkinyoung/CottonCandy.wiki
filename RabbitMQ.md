@@ -146,3 +146,15 @@ channel.queueBind(queueName, "logs", "");
 * channel 연결까지 후에, exchange, queue를 연결하는것은 존재하지않는 exchange에 대한 조회를 막기위함???먼말.. ㅠㅜ
 * exchage가 아직 Queue 바인딩 되기전에 들어온 데이터들은 안전하게 날리는 방법이 있음.
 ![](http://corecode.pe.kr/img/2018_02_04/image0.png)
+
+
+### Topic
+* topic은 하나의 알파벳으로 이루어진 routing_key가 아니라 routing_key의 문자열 목록
+* .으로 구분되어진다(stock.usd.nyse / nyse.vmw / quick.orange.rabbit)(255bytes 까지)
+* 구분되어지는 모든 문자열들이 일치하는 Queue에 Message 전달
+```
+ *(star) 는 임의의 하나의 단어가 있어야함
+ #(hash) 임의의 단어가 없어도 되고 여려개라도 됨
+```
+![](https://www.rabbitmq.com/img/tutorials/python-five.png)
+
