@@ -122,7 +122,7 @@ channel.basicPublish("", "task_queue",
 ```java
 channel.basicPublish( "logs", "", null, message.getBytes());
 ```
-#### direct
+#### direct(Routing)
 ![](https://www.rabbitmq.com/img/tutorials/direct-exchange.png)
 ![](https://www.rabbitmq.com/img/tutorials/direct-exchange-multiple.png)
 * routing key값이랑 정확이 일치하는 Queue로 메시지전달
