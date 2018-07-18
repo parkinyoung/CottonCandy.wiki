@@ -19,3 +19,19 @@
 5. Declaratively using Consul-based discovery (via a plugin)
 6. Declaratively using etcd-based discovery (via a plugin)
 Manually with rabbitmqctl
+
+* 다이나믹하게 클러스트링했다가 제거 했다가 할수 있음
+
+## Cluster Formation Requirements
+* 각 클러스터의 노드들을 호스트네임을 해석할줄 알아야함
+* 해석순서
+```
+ DNS records
+ Local host files
+```
+* 제한적인 환경(host설정이 어려운경우)에서 사용하는경우, 얼랭VM을 통해서 머 [설정하는법](http://erlang.org/doc/apps/erts/inet_cfg.html)이 있음
+* FQDNs를 사용하기 위해서 Config에 RABBITMQ_USE_LONGNAME 값을 설정하면됨.
+
+## Nodes in a cluster([자세한내용](https://www.rabbitmq.com/ha.html))
+* RabbitMQ의 브로커는 모든 노드의 데이터를 복제시킴. 
+* 특정 Queue에서 Exception이 발생하더라도 default Node에서 데이터를 가져감
