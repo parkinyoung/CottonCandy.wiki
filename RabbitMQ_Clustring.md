@@ -35,3 +35,7 @@ Manually with rabbitmqctl
 ## Nodes in a cluster([자세한내용](https://www.rabbitmq.com/ha.html))
 * RabbitMQ의 브로커는 모든 노드의 데이터를 복제시킴. 
 * 특정 Queue에서 Exception이 발생하더라도 default Node에서 데이터를 가져감
+### Nodes are Equal Peers
+* 분산시스템중 리더/팔로우어가 구분되어져 있는 것들이 있지만, RabbitMQ는 아님.
+* RabbitMQ에서는 모든 노드들이 Peer관계를 가짐/ 동일하다고 생각되어져야함.
+* 개인 플러그인들은 특정 노드를 특정한 기간동안에 '특별하다'라고 지정할수 있음.
