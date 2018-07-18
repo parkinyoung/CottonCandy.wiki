@@ -18,3 +18,4 @@
 4. Declaratively using Kubernetes discovery (via a plugin)
 5. Declaratively using Consul-based discovery (via a plugin)
 6. Declaratively using etcd-based discovery (via a plugin)
+Manually with rabbitmqctl
