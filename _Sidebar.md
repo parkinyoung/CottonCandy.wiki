@@ -1,8 +1,8 @@
 # [[Home]]
 # RabbitMQ
-### tutotials
-### tutotials
+### docs
 * [[Configuration]]
+### tutotials
 * [[Simplest Queue]]
 * [[Work Queues]]
 * [[Publish Subscribe]]
