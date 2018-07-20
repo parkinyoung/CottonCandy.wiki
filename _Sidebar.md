@@ -2,7 +2,7 @@
 # RabbitMQ
 ### tutotials
 ### tutotials
-* [[configuration]]
+* [[Configuration]]
 * [[Simplest Queue]]
 * [[Work Queues]]
 * [[Publish Subscribe]]
