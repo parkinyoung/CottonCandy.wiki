@@ -1,6 +1,6 @@
 # [[Home]]
 # RabbitMQ
-## tutotials
+### tutotials
 * [[Simplest Queue]]
 
 # 실습
