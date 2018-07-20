@@ -1,6 +1,6 @@
 # [[Home]]
 # RabbitMQ
-*[[Simplest_queue]]
+* [[Simplest Queue]]
 
 # 실습
 * [[스프링부트 시작하기]]
