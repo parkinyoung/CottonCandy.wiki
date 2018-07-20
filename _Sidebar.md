@@ -2,6 +2,7 @@
 # RabbitMQ
 ### tutotials
 * [[Simplest Queue]]
+* [[Work Queues]]
 
 # 실습
 * [[스프링부트 시작하기]]
