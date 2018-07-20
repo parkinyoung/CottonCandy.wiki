@@ -4,6 +4,7 @@
 * [[Simplest Queue]]
 * [[Work Queues]]
 * [[Publish Subscribe]]
+* [[Topic]]
 
 # 실습
 * [[스프링부트 시작하기]]
