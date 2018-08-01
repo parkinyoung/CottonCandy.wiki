@@ -15,6 +15,11 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-ext
 
 #### 기본 프로포티 로드 순서
  * Devtools global settings properties on home directory (~/.spring-boot-devtools.properties.)
- * @TestPropertySource ()
+ * 테스트 클래스 파일 위에 (@TestPropertySource)
+ * 테스트 클래스 파일 위에 (@SpringBootTest#properties) 
+ * Command Line Argument
+ * SPRING_APPLICATION_JSON 환경변수나 시스템 프로포티즈에 있는 값
+ * 
+ 
 
  
