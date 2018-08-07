@@ -7,4 +7,20 @@ public static void main(String[] args) {
 }
 ```
 스프링 어플리케이션이 시작할때, INFO 레벨로 많은 어플리케이션 정보를 볼수 있음.
-[LogLevel변경](https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-custom-log-levels)
+=> [LogLevel변경](https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/#boot-features-custom-log-levels)
+
+### 23.1 Stratup Failure
+만약 너의 어플리케이션의 시작을 실패한다면, 등록된 FailureAnalyzers가 에러메세지를 찾고 문제를 해결한다. 예를들어, 만약 너가 이미 사용중인 8080 포트로 어플리케이션을 시작하려한다면, 아래와 같은 메세지를 얻을 수 있다.
+```
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Embedded servlet container failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+```
