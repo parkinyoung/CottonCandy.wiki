@@ -34,4 +34,12 @@ SpringApplication Construct Arg 에는 @Configuration Classes 및 xml Configurat
 ### 23.4 Fluent Builder API
 Spring Context 사이의 관계설정
 
+### 23.5 Application Events and Listeners
+SpringApplication.addListeners(…​) / SpringApplicationBuilder.listeners(…​) 함수를 이용해서 SpringApplication의 특정 이벤트 리스너들을 등록할 수 있음.
+* ApplicationStartingEvent : 초기화 작업 및 리스너 등록 이후, ApplicationContext Process 들이 수행되기 직전
+* ApplicationEnvironmentPreparedEvent : 환경을 알게 됬을 경우 이후, Context가 생성되기 직전
+* ApplicationPreparedEvent : 로드될 빈이 정의된 후, Context가 새로고침이 시작되기 전
+* ApplicationStartedEvent : Context가 새로고침 된 후, 어떤 CommandLine 혹은 어플리케이션이 수행되기 전
+* ApplicationReadyEvent : 어떤 CommandLine 혹인 어플리케이션이 호출됬을 경우 / 서비스 요청을 받을 수 있는 상태로 인식
+* ApplicationFailedEvent : Application 이 시작하다가 exception이 발생했을 경우
 
