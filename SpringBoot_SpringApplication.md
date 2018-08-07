@@ -43,3 +43,11 @@ SpringApplication.addListeners(…​) / SpringApplicationBuilder.listeners(…�
 * ApplicationReadyEvent : 어떤 CommandLine 혹인 어플리케이션이 호출됬을 경우 / 서비스 요청을 받을 수 있는 상태로 인식
 * ApplicationFailedEvent : Application 이 시작하다가 exception이 발생했을 경우
 이벤트 발생시, 자식 Context 한테로 이벤트 전이가됨
+
+### 23.6 Web Environment
+스프링 어플리케이션은 맞는 타입의 ApplicationContext 생성하려한다. WebApplicationType을 결정짓는 알고리즘은 간단하다
+* Spring MVC 가 나타나면, AnnotationConfigServletWebServerApplicationContext가 사용됨.
+* Spring MVC 가 나타나지 않고, WebFlux가 나타나면, AnnotationConfigReactiveWebServerApplicationContext가 사용됨.
+* 나머지는 AnnotationConfigApplicationContext가 사용됨.
+
+
