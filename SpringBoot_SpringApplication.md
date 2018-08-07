@@ -29,5 +29,9 @@ Identify and stop the process that's listening on port 8080 or configure this ap
 
 ### 23.3 Customizing SpringApplication
 SpringApplication도 Customizing 가능
-SpringApplication Construct
+SpringApplication Construct Arg 에는 @Configuration Classes 및 xml Configuration이 들어감
+
+### 23.4 Fluent Builder API
+Spring Context 사이의 관계설정
+
 
