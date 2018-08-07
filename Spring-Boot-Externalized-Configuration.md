@@ -19,7 +19,9 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-ext
  * 테스트 클래스 파일 위에 (@SpringBootTest#properties) 
  * Command Line Argument
  * SPRING_APPLICATION_JSON 환경변수나 시스템 프로포티즈에 있는 값
- * 
+ * ServletConfig 초기화 변수
+ * ServletContext 초기화 변수
+ * JNDI attributes from java:comp/env ?? => 이건 어케 설정하는것인가..
  
 
  
