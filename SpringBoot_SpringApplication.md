@@ -50,4 +50,21 @@ SpringApplication.addListeners(…​) / SpringApplicationBuilder.listeners(…�
 * Spring MVC 가 나타나지 않고, WebFlux가 나타나면, AnnotationConfigReactiveWebServerApplicationContext가 사용됨.
 * 나머지는 AnnotationConfigApplicationContext가 사용됨.
 
+### 23.8 Using the ApplicationRunner or CommandLineRunner
+```java
+import org.springframework.boot.*;
+import org.springframework.stereotype.*;
+
+@Component
+public class MyBean implements CommandLineRunner {
+
+	public void run(String... args) {
+		// Do something...
+	}
+
+}
+```
+ApplicationRunner, CommandLineRunner의 run 은 SpringApplication.run(...) 이 완성되기 전에 호출됨
+
+
 
