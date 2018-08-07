@@ -24,3 +24,10 @@ Action:
 
 Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
 ```
+### 23.2 Customizing the Banner
+스프링 어플리케이션 시작시 나오는 배너문구를 Customize 가능 
+
+### 23.3 Customizing SpringApplication
+SpringApplication도 Customizing 가능
+SpringApplication Construct
+
