@@ -22,6 +22,8 @@ https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-ext
  * ServletConfig 초기화 변수
  * ServletContext 초기화 변수
  * JNDI attributes from java:comp/env ?? => 이건 어케 설정하는것인가..
+ * java System Properties (System.getProperties())
+ * 
  
 
  
