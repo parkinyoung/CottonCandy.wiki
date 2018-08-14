@@ -41,9 +41,13 @@ Hystrix 에 서킷브레이킹 단위
 다른 함수들을 동일 한 서킷의 영향을 받게 하고 싶다면 @HystrixCammand(commandKey ="ExtDep1")
 이런식으로 CommandKey를 넣어주면 됨
 => 동일한 쓰레드풀에서 놀게된다는 의미
+=> maxThread 수를 지정함으로써 장애 전파를 막을수 있음
+ * 세마포어방식을 사용해서 같은 워커스레드를 사용하는 방식도 있음
 
 Circuit이 오픈됬을때 Fallback 설정으로 호출될 함수를 설정할수 있음.
  
 특정 메소드에 대한 timeout을 예측하기가 힘듬.. 
 => resTemplate에 대한 timoutException을 기대하는 것이아니라 서킷 브레이커 자체에 timeout을 설정할수 있음.(default값은 1000ms)
 => 만약에 circuit에 대한 타임아웃을 사용하고 싶지 않다면, 글로벌하게 무시 설정바께 할수 없음.
+
+
