@@ -1,1 +1,25 @@
-.
+Netflix OSS
+=> EvCache, Hystrix, Spectator, Eureka, Ribbon, Archaius
+
+스프링 클라우드 제공기능
+=> Config, Stream, Sleuth, Contract, Eureka, Ribbon, Hystrix
+
+중복되는 내용
+=> Eureka, Ribbon, Hystrix
+=> netflex에서 제공하는 좋은 기능들을 한겹 싸서 spring cloud에서 제공
+
+Hystrix Circuit Braker
+
+<Hystrix 적용하기>
+
+@HystrixCammand
+public void callAPI() {
+   restTemplate.getForObject(uri, Object.class)
+}
+
+=> 이렇게 호출된다면 함수가 호출되기 전에 어떤 동작을 할까? 
+1) 메소드 호출했을 때 interceptor 되어서 이 함수는 누군가의 의해서 대신실행
+2) 실행된 결과를 성공 실패로 누군가의 의해서 기록되고 통계를 내어짐
+3) 기록된 통계를 통해서 상황별로 조치가 취해짐
+
+=> 서킷이 오픈된다는 의미는 메세지 호출이 차단되는 것을 의미(소모되는 메모리를 차단해버리기 위해)
