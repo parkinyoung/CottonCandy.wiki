@@ -24,3 +24,22 @@ public void callAPI() {
 
 => 서킷이 오픈된다는 의미는 메세지 호출이 차단되는 것을 의미(소모되는 메모리를 차단해버리기 위해)
    * 비정상적인 상태의 서버와 반복적인 호출을 통해서 나의서버가 영향받지 않기 위해 보호조치
+
+
+기본설정
+=> 10초동안 20개 이상의 호출이 발생 했을때 50% 이상의 호출에서 에러가 발생하면 Circuit Open
+=> 5초마다 재시도 , 성공시 circuit close됨
+
+관리자 (Hystrix Thread Pool)
+통계내는놈 (Circuit Breaker 객체가)
+
+Hystrix 에 서킷브레이킹 단위
+@HystrixCammand 적용단위 
+=> 동일한 호스트, 비슷한 경로로 전달시 따로따로 적용하는것보다 
+동일한 호스트 자체에 거는것이 좋으나? 
+
+다른 함수들을 동일 한 서킷의 영향을 받게 하고 싶다면 @HystrixCammand(commandKey ="ExtDep1")
+이런식으로 CommandKey를 넣어주면 됨
+
+Circuit이 오픈됬을때 Fallback 설정으로 호출될 함수를 설정할수 있음.
+ 
