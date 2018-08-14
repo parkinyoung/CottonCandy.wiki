@@ -50,4 +50,37 @@ Circuit이 오픈됬을때 Fallback 설정으로 호출될 함수를 설정할�
 => resTemplate에 대한 timoutException을 기대하는 것이아니라 서킷 브레이커 자체에 timeout을 설정할수 있음.(default값은 1000ms)
 => 만약에 circuit에 대한 타임아웃을 사용하고 싶지 않다면, 글로벌하게 무시 설정바께 할수 없음.
 
+RIBBON
 
+L4는 비용이 비싸고, 유연성이 떨어짐
+로드발랜싱 스킴이 제한적임 라운드로빈, 스티키
+
+=> Client 쪽에 로드 발런싱을 맡길수 있음.
+=> 로드발랜싱 스킴은 목적에 맡게 변경이 가능
+
+1. 서버목록 설정방법
+1) Configuration을 통한 서버목록설정
+2) Discovery를 이용해서 현재 런타임의 동적인 서버동작
+
+2. IRule
+1) Simple Round Robin
+2) Response Time Weighted - 서버별 응답시간 조절
+3) Availability Filter
+ - 최근 3번 연속 에러를 발생시킨 서버를 로드발랜싱 대상에서 일정시간동안 제외시킴
+
+3. IPing 
+1) 특정서버가 떠있음을 확인
+ - 특정 URL 확인
+ - 디스커버리를 이용해서 동적으로 적용가능
+
+4. Retry
+1) 특정서버로 호출실패시 Retry 횟수 설정가능
+2) Exception 발생혹은 HTTP 특정 Status
+
+5. 사용방법
+
+@LoadBalance
+@Bean
+RestTemplate restTemplate() {
+   return new RestTemplate
+}
