@@ -84,3 +84,12 @@ L4는 비용이 비싸고, 유연성이 떨어짐
 RestTemplate restTemplate() {
    return new RestTemplate
 }
+@LoadBalance 이렇게 하는것만으로도 
+Client Side Ribbon이 내장되어 사용되어짐
+
+=> Ribbon이 내장되어 잇는 라이브러리(Spring Cloud Feign Client, Zuul Api Gateway)
+
+
+EUREKA
+
+=> 서버가 동적으로 투입되면 인식해서 서버 목록에 추가되고 빼지는것
