@@ -96,3 +96,5 @@ EUREKA
 
 @EnableEurekaServer
 @EnableEurekaClient
+
+=> 고로 Ribbon 이랑 Eureka랑 같이 써야되는데, Ribbon 에서 서버 목록들을 Eureka가 동적으로 줌
