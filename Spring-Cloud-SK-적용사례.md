@@ -93,3 +93,6 @@ Client Side Ribbon이 내장되어 사용되어짐
 EUREKA
 
 => 서버가 동적으로 투입되면 인식해서 서버 목록에 추가되고 빼지는것
+
+@EnableEurekaServer
+@EnableEurekaClient
