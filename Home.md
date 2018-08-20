@@ -13,3 +13,6 @@
 ##### Java
   - [자바8 : Java8 in Action](http://www.yes24.com/24/goods/17252419?scode=032&OzSrank=1)
   - [Effective Java](http://www.kyobobook.co.kr/product/detailViewEng.laf?ejkGb=ENG&mallGb=ENG&barcode=9780134685991&orderClick=LAG&Kc=)
+##### 기타
+  - 자료구조
+  - 알고리즘
