@@ -1,5 +1,5 @@
 3.31일 까지, 공부할것들
-##### Spring Boot 1달
+##### Spring Boot + RabbitMQ 1달
   - Spring Configuration
   - Spring Profile
   - Spring Bean 로드 과정
