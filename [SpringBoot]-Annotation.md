@@ -5,5 +5,7 @@ Component, Controller, Service, Repository
 2) @RestController : Web 요청이 들어올때, Spring에 의해서 핸들링됨, 결과값을 Return 할때, Spring에게 Rendering을 요청함
 3) @RequestMapping : '/'를 기준으로 Spring에게 라우팅 정보를 알려주는 어노테이션
 4) @EnableAutoConfiguration : 추가된 dependency들을 보고 스프링에서 필요한 설정을 자동으로 해줌
-   (예를들어 spring-boot-starter-web 이면, 스프링에서 웹어플리케이션이구나 하고 자동으로 웹관련 설정을을 해줌)
+```
+예를들어 spring-boot-starter-web 이면, 스프링에서 웹어플리케이션이구나 하고 자동으로 웹관련 설정을을 해줌
+```
  
