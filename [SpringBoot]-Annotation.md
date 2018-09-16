@@ -8,5 +8,7 @@ Component, Controller, Service, Repository
 ```
 예를들어 spring-boot-starter-web에 dependency가 있으면, 
 스프링에서 웹어플리케이션이구나 하고 자동으로 웹관련 설정을을 해줌
+starter랑 궁합이 잘맞게 설계됬지만 두가지 컨셉이 딱 묶여있는 것은 아님
+jar 디펜던시를 자유롭게 할수 있으며, Autoconfigure를 하는 것이 최선의 방안
 ```
  
