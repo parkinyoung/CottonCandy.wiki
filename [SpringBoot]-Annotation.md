@@ -12,3 +12,12 @@ starter랑 궁합이 잘맞게 설계됬지만 두가지 컨셉이 딱 묶여있
 jar 디펜던시를 자유롭게 할수 있으며, Autoconfigure를 하는 것이 최선의 방안
 ```
  
+spring-boot-starter-parent 의 Default 값
+
+- Java 1.8
+- UTF-8 source-encoding
+- spring-boot-dependencies 상속
+- repackage goal 설정
+- resource filtering 리소스 경로 설정
+- plugin 설정(exec plugin, Git commit ID, shade)
+- profile 에 따른 properties 설정
