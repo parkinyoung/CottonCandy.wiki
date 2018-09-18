@@ -11,11 +11,12 @@ Component, Controller, Service, Repository
 starter랑 궁합이 잘맞게 설계됬지만 두가지 컨셉이 딱 묶여있는 것은 아님
 jar 디펜던시를 자유롭게 할수 있으며, Autoconfigure를 하는 것이 최선의 방안
 ```
-5) @SpringBootApplication : Spring에서 찾는 모든 것의 기준 패키지
+5) @SpringBootApplication
 ```
  @EnableAutoConfiguration, @ComponentScan(Spring에서 찾는 모든 것의 기준 패키지), @Configuration 
  어노테이션을 합친것
 ```
+=> 기본적으로 스프링부트를 사용하려는 개발자면 기본적으로 필요한 설정들이므로
 spring-boot-starter-parent 의 Default 값
 
 - Java 1.8
