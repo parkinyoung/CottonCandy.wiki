@@ -34,3 +34,5 @@ topic은 생산된 data의 카테고리임. 카프카의 Topic은 항상 멀티 
 
 각각의 topic 에서, Kafka 클러스터는 분산된 로그를 아래 보이는것과 같이 유지함
 ![](https://kafka.apache.org/20/images/log_anatomy.png)
+
+각각의 파티션들은 정렬되있고, 불변의 순서를 가진 Data 
