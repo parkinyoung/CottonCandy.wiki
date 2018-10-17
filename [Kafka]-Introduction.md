@@ -23,3 +23,7 @@ Kafka는 4개의 주요한 API를 가짐
 효율적으로 input Streams 에서 output Stream으로 전달
 4. Connector API : Producer, Consumer가 Kafka topic과 재사용 가능한 연결을 할수 있도록 해줌. 예를 들어, 관계형 데이터베이스에 대한 커넥터는 테이블에 대한 모든 변경 사항을 캡처 할 수 있슴(?????무슨상관)
 
+Kafka 에서 클라이언트와 서버의 커뮤니케이션은 간단하고, 고성능성을 가진 TCP protocol을 사용함. 
+이 프로토콜은 버전이 지정되며 이전 버전과의 하위 호환성을 유지함. Kafka는 많은 언어들용 Client를 제공함.
+
+Topics and Logs
