@@ -4,3 +4,22 @@ Kafka는 스트리밍 플랫폼
 1. Data이 Stream을 생산하고 구독함(Message Queue랑 유사한 기능을 함)
 2. 장애 상황이 발생하더라도 Data의 Stream을 내구성 있게 저장함
 3. Data Stream이 발생한 순간 기록함
+
+Kafka는 일반적으로 두종류의 어플리케이션에서 사용됨
+1. 시스템 또는 응용 프로그램간에 데이터를 안정적으로 얻는 실시간 스트리밍 데이터 파이프 라인 구축
+2. 데이터 스트림을 변환하거나 이에 반응하는 실시간 스트리밍 애플리케이션 구축
+
+Kafka가 어떻게 동작하는지 이해하기 위해서, Bottom up으로 Kafka를 살파보자
+
+Kafka의 컨셉
+1. Kafka는 하나이상의 클러스터로 동작, 다수의 데이터센터를 가짐
+2. Kafka 클러스터는 Data Stream을 topics이라 불리는 카테고리 안에 저장함
+3. Kafka 의 각각의 Data는 key, value, timestamp로 구성되어짐
+
+Kafka는 4개의 주요한 API를 가짐
+1. Producer API : 하나이상의 Kafka 토픽에다가 Data Stream을 보냄
+2. Consumer API : 하나이상의 Kafka 토픽을 구독함(생산된 Data Stream을 처리함)
+3. Streams API : Stream 처리할수 있도록 함. 하나이상의 토픽에서 input Stream을 소비하고 output Stream을 생산함.
+효율적으로 input Streams 에서 output Stream으로 전달
+4. Connector API : Producer, Consumer가 Kafka topic과 재사용 가능한 연결을 할수 있도록 해줌. 예를 들어, 관계형 데이터베이스에 대한 커넥터는 테이블에 대한 모든 변경 사항을 캡처 할 수 있슴(?????무슨상관)
+
