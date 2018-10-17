@@ -27,3 +27,10 @@ Kafka 에서 클라이언트와 서버의 커뮤니케이션은 간단하고, �
 이 프로토콜은 버전이 지정되며 이전 버전과의 하위 호환성을 유지함. Kafka는 많은 언어들용 Client를 제공함.
 
 Topics and Logs
+
+Data Stream을 위해 Kafka가 만든 추상개념 topic을 살펴보자
+ 
+topic은 생산된 data의 카테고리임. 카프카의 Topic은 항상 멀티 구독자를 가짐. 즉, topic은 0,1,혹은 다수의 소비자를 가짐
+
+각각의 topic 에서, Kafka 클러스터는 분산된 로그를 아래 보이는것과 같이 유지함
+![](https://kafka.apache.org/20/images/log_anatomy.png)
