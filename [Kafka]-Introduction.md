@@ -74,3 +74,6 @@ kafka MirrorMaker는 지역복제 기능을 클러스터들을 위해 제공한�
 소비자들은 그들 스스로를 consumer group name으로 명명해서 부르고, 각각의 topic으로 발행된 레코드는 하나의 소비자(Subscribe Consumer Group 중)에게 전달된다. Consumer instance들은 분리된 프로세스와 머신에서 동작할수 있다. 만약 모든 소비자 인스턴스가 같은 소비자 그룹을 가진다면 그 기록은 효율적으로 균형잡히게 소비자 인스턴스로 전달된다.
 만약 모든 소비자 인스턴스가 다른 소비자 그룹을 가진다면 각각의 레코드는 브로드캐스팅된다.(★Consumer group 당 메시지 하나씩 전달)
 ![](https://kafka.apache.org/20/images/consumer-groups.png)
+두 개의 카프카 서버는 4개의 파티션과 2개의 Consumer group을 가지고 있다. Consumer group A는 두개의 Consumer Instance를 가지고 group B는 4개의 Consumer Instance를 가진다. 
+
+그러나 일반적으로 가장작은 Consumer group을 가진 토픽을 찾는다
