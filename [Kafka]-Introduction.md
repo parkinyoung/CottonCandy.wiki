@@ -76,4 +76,7 @@ kafka MirrorMaker는 지역복제 기능을 클러스터들을 위해 제공한�
 ![](https://kafka.apache.org/20/images/consumer-groups.png)
 두 개의 카프카 서버는 4개의 파티션과 2개의 Consumer group을 가지고 있다. Consumer group A는 두개의 Consumer Instance를 가지고 group B는 4개의 Consumer Instance를 가진다. 
 
-그러나 일반적으로 가장작은 Consumer group을 가진 토픽을 찾는다
+그러나 일반적으로 가장작은 Consumer groups(논리적으로 구독자인)을 가진 토픽을 찾는다(????). 각 그룹은 장애를 대비해 확장할 수 있는 많은 소비자 인스턴스를 가지고 있다. 이것은 publish-subscribe 구조에서 단지 구독자가 싱글스레드가 아니라 소비자의 클러스터로 바뀐 구조이다.
+
+카프카의 소비방식은 로그를 파티션으로 나누고, 각 컨슈머 인스턴스 
+
