@@ -10,6 +10,23 @@ Spring Cloud Stream
 통합 기능들 중에서
 Messaging Middleware를 통합사용하기 위해서 Spring Cloud Stream을 사용
 
+Spring Cloud Stream 에서 제공하는 기본적인 형태의 Binding
+```java
+public interface Sink {
+  String INPUT = "input";
+
+  @Input(Sink.INPUT)
+  SubscribableChannel input();
+}
+```
+```java
+public interface Source {
+    String OUTPUT = "output";
+
+    @Output("output")
+    MessageChannel output();
+}
+```
 기본코드
 ```java
 @SpringBootApplication
