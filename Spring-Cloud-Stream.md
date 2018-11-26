@@ -10,7 +10,19 @@ Spring Cloud Stream
 그 기능들 중에서 우리는 MessageBinding 용으로 Spring Cloud Stream을 사용
 
 ```
+@SpringBootApplication
 @EnableBinding(Sink.class)
+public class VoteRecordingSinkApplication {
+
+  public static void main(String[] args) {
+    SpringApplication.run(VoteRecordingSinkApplication.class, args);
+  }
+
+  @StreamListener(Sink.INPUT)
+  public void processVote(Vote vote) {
+      votingService.recordVote(vote);
+  }
+}
 ```
 => Sink Binding을 사용할 수 있음
 => 프레임 워크에 신호가 보내짐. 메시징 미들웨어는 Sink.INPUT 채널에 바인딩 된 대상 (즉, 대기열, 주제 등)을 자동으로 만듬.
