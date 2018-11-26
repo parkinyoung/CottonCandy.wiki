@@ -12,7 +12,7 @@ Spring Cloud Stream
 ```
 @EnableBinding(Sink.class)
 ```
-=> Sink Binding를 이 클래스에서 사용할 수있다.
+=> Sink Binding을 사용할 수 있음
 => 프레임 워크에 신호가 보내짐. 메시징 미들웨어는 Sink.INPUT 채널에 바인딩 된 대상 (즉, 대기열, 주제 등)을 자동으로 만듬.
 
 ```
