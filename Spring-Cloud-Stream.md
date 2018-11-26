@@ -27,6 +27,10 @@ public interface Source {
     MessageChannel output();
 }
 ```
+```java
+public interface Processor extends Source, Sink {
+}
+```
 기본코드
 ```java
 @SpringBootApplication
