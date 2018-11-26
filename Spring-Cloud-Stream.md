@@ -7,6 +7,8 @@ Spring Integration
 Spring Cloud Stream
 * Spring Integration + Spring Boot의 결합
 
+그 기능들 중에서 우리는 MessageBinding 용으로 Spring Cloud Stream을 사용
+
 ```
 @EnableBinding(Sink.class)
 ```
