@@ -7,9 +7,11 @@ Spring Integration
 Spring Cloud Stream
 * Spring Integration + Spring Boot의 결합
 
-그 기능들 중에서 우리는 MessageBinding 용으로 Spring Cloud Stream을 사용
+통합 기능들 중에서
+Messaging Middleware를 통합사용하기 위해서 Spring Cloud Stream을 사용
 
-```
+기본코드
+```java
 @SpringBootApplication
 @EnableBinding(Sink.class)
 public class VoteRecordingSinkApplication {
