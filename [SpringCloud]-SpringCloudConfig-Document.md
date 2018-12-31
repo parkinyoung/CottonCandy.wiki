@@ -45,3 +45,11 @@ spring:
 ```shell
 > curl localhost:8888/foo/development
 ```
+``` 
+/{application}/{profile}[/{label}]
+/{application}-{profile}.yml
+/{label}/{application}-{profile}.yml
+/{application}-{profile}.properties
+/{label}/{application}-{profile}.properties
+```
+=> 이와같은 URL 경로로 사용하는 Properties파일과 값을 조회할수 있음
