@@ -17,6 +17,7 @@ public class ConfigServer {
 }
 ```
 ### 3. Git 백엔드 설정
+```yaml
 spring:
   profiles:
     active: git // 어떤 백엔드를 사용할 것인가
@@ -28,4 +29,5 @@ spring:
           order: 1
           ignoreLocalSshSettings: true
           searchPaths : properties-alpha, properties-local
-          privateKey: |
+          privateKey: 
+```
