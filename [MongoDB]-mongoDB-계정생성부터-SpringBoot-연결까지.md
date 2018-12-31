@@ -22,3 +22,4 @@ db.dropDatabase(); // 데이터베이스 제거
 security:
   authorization: enabled
 ```
+=> 이걸 명시하지 않으면 인증하지 않은 사용자도 DB로 접근이 가능함
