@@ -76,6 +76,6 @@ public class MongodbEnvironmentRepository implements EnvironmentRepository, Orde
 	}
 }
 ```
-1) EnvironmentRepository : Property 조회 URL이 호출될때마다 수행될 findOne() 구현, extends 받은 구현체의 findOne()가 모두 호출되어 진다
+1) EnvironmentRepository : Property 조회 URL이 호출될때마다 수행될 findOne() 구현, extends 받은 구현체의 findOne()가 모두 호출되어 짐
 2) Ordered : Properties 적용 우선순위가 필요한 경우 extends, 사용하지 않는 경우, 가장 우선순위가 낮음
 
