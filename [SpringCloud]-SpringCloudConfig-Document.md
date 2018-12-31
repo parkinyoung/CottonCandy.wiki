@@ -68,7 +68,8 @@ public class MongodbEnvironmentRepository implements EnvironmentRepository, Orde
 		Map<String, String> propertiesValueMap = property.getValue();
 
 		environment.add(new PropertySource("text-" + profile + ".xml", propertiesValueMap));
-		return environment;
+		// 형태는 이런식으로 Environment에 Property파일명과 Property의 Key와 Value값을 넣어주면된다.
+                return environment;
 	}
 
 	@Override public int getOrder() {
