@@ -61,3 +61,5 @@ spring:
 ```java
 public class MongodbEnvironmentRepository implements EnvironmentRepository, Ordered { ... }
 ```
+=> EnvironmentRepository : Property 조회 URL이 호출될때마다 수행될 findOne() 구형
+=> Ordered : Properties 적용 우선순위가 필요한 경우 extends, 사용하지 않는 경우, 가장 우선순위가 낮음
