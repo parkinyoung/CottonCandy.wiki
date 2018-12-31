@@ -55,13 +55,13 @@ spring:
 => AbstractMongoConfiguration extends를 받고, override를 받아서 구현
 ```
 	@Override public MongoClient mongoClient() {
-		ServerAddress address = new ServerAddress(this.address, port);
+		ServerAddress address = new ServerAddress({HOST}, {PORT});
 		MongoCredential credential = MongoCredential.createCredential({ID}, {AuthenticationDB}, {PASSWORD}.toCharArray());
 		MongoClientOptions options = MongoClientOptions.builder().build();
 		return new MongoClient(address, credential, options);
 	}
 
 	@Override protected String getDatabaseName() {
-		return database;
+		return {접근 데이터베이스};
 	}
 ```
