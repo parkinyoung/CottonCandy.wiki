@@ -26,7 +26,7 @@ security:
 => 이걸 명시하지 않으면 인증하지 않은 사용자도 DB로 접근이 가능함
 
 ## MongoDB 스프링부트 연동
-### 
+### Dependency 추가 
 ```
   <dependency>
     <groupId>org.springframework.boot</groupId>
