@@ -16,7 +16,7 @@ public class ConfigServer {
   }
 }
 ```
-### 3. Git 백엔드 설정
+### 3. 백엔드 타입 설정
 ```yaml
 spring:
   profiles:
@@ -25,7 +25,9 @@ spring:
 1) SpringCloudConfig에서 spring.profile.active는 Config서버 백엔드 종류를 설정하는데 사용
 2) 다수의 백엔드를 사용하고 싶다면, ','로 구분해서 사용가능
 3) 동일한 환경의 백엔드를 여러개 등록해서 사용하고 싶다면, composite이라고 설정해야함 
+4) 모든 Default 설정값들은 configserver.yaml 파일에서 가지고 있음
 
+### 3. Git 백엔드 설정
 ```yaml
 spring:
   cloud:
@@ -37,4 +39,9 @@ spring:
           ignoreLocalSshSettings: true // 로컬(.ssh)에 있는 설정을 바라보지 않도록 설정 추가
           searchPaths : {Property 파일 가져올 경로}
           privateKey: {ssh 키}
+```
+=> HTTP 연동을 사용할 경우, username/password 로 인증, SSH 연동을 사용할 경우, SSH 키값으로 인증
+### 4. Properties 값조회
+```shell
+> curl localhost:8888/foo/development
 ```
