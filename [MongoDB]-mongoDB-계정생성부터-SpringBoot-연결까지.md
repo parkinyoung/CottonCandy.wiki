@@ -44,5 +44,5 @@ spring:
       host: {DB HOST}
       port: {DB PORT}
 ```
-=> Mongo 관련 기본 Configuration은 MongoPropertie.java에 설정되어있음 
+=> Mongo 관련 기본 Configuration은 MongoPropertie.java에 설정되어있음/ MongoTemplete을 자동으로 생성
 
