@@ -59,7 +59,22 @@ spring:
 
 ### 5. Custom 백엔드 연결하기
 ```java
-public class MongodbEnvironmentRepository implements EnvironmentRepository, Ordered { ... }
+public class MongodbEnvironmentRepository implements EnvironmentRepository, Ordered { 
+...	
+        @Override public Environment findOne(String application, String profile, String label) {
+		String[] profiles = StringUtils.commaDelimitedListToStringArray(profile);
+		Environment environment = new Environment("mongo", profiles, "master", null, null);
+		Property property = propertyRepository.findOneByProfile(profile);
+		Map<String, String> propertiesValueMap = property.getValue();
+
+		environment.add(new PropertySource("text-" + profile + ".xml", propertiesValueMap));
+		return environment;
+	}
+
+	@Override public int getOrder() {
+		return order;
+	}
+}
 ```
 1) EnvironmentRepository : Property 조회 URL이 호출될때마다 수행될 findOne() 구형
 2) Ordered : Properties 적용 우선순위가 필요한 경우 extends, 사용하지 않는 경우, 가장 우선순위가 낮음
