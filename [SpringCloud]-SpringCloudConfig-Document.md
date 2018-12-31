@@ -22,9 +22,10 @@ spring:
   profiles:
     active: git // 어떤 백엔드를 사용할 것인가 (ex. vault, svn, git, jdbc)
 ```
-##### 1) SpringCloudConfig에서 spring.profile.active는 Config서버 백엔드 종류를 설정하는데 사용
-##### 2) 다수의 백엔드를 사용하고 싶다면, ','로 구분해서 사용가능
-##### 3) 
+1) SpringCloudConfig에서 spring.profile.active는 Config서버 백엔드 종류를 설정하는데 사용
+2) 다수의 백엔드를 사용하고 싶다면, ','로 구분해서 사용가능
+3) 동일한 환경의 백엔드를 여러개 등록해서 사용하고 싶다면, composite이라고 설정해야함 
+
 ```yaml
 spring:
   cloud:
@@ -32,8 +33,8 @@ spring:
       server:
         git:
           uri: {GitCloneURL}
-          order:  
-          ignoreLocalSshSettings: true
-          searchPaths : properties-alpha, properties-local
-          privateKey: 
+          order: {Properties 적용 우선순위}
+          ignoreLocalSshSettings: true // 로컬(.ssh)에 있는 설정을 바라보지 않도록 설정 추가
+          searchPaths : {Property 파일 가져올 경로}
+          privateKey: {ssh 키}
 ```
