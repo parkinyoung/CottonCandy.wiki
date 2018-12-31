@@ -20,13 +20,19 @@ public class ConfigServer {
 ```yaml
 spring:
   profiles:
-    active: git // 어떤 백엔드를 사용할 것인가
+    active: git // 어떤 백엔드를 사용할 것인가 (ex. vault, svn, git, jdbc)
+```
+##### 1) SpringCloudConfig에서 spring.profile.active는 Config서버 백엔드 종류를 설정하는데 사용
+##### 2) 다수의 백엔드를 사용하고 싶다면, ','로 구분해서 사용가능
+##### 3) 
+```yaml
+spring:
   cloud:
     config:
       server:
         git:
-          uri: git@oss.navercorp.com:naverpay-user/naverPayUserConfig.git
-          order: 1
+          uri: {GitCloneURL}
+          order:  
           ignoreLocalSshSettings: true
           searchPaths : properties-alpha, properties-local
           privateKey: 
