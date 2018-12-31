@@ -1,6 +1,17 @@
-1. mongoDB 계정생성
+### 1. MongoDB 계정생성
+```
+use admin
+> db.createUser({user: "{ID}", pwd: "{PASSWORD}", roles:["root"]})
+```
+#### 1-1. 간단한 MongoDB 명령어
+```
+show dbs; // 데이터베이스 목록 노출
 
-1) show dbs; : 데이터베이스 목록 노출
-2) use {databaseName} && db.dropDatabase(); 
-
-비밀번호 id로 접속 ./bin/mongo localhost:11000 -u "npay" -p "npay" --authenticationDatabase "admin"
+use {databaseName}  
+db.dropDatabase(); // 데이터베이스 제거 
+```
+### 2. 계정으로 MongoDB 접속 방법
+```
+.mongo localhost:{PORT} -u "{ID}" -p "{PASSWORD}" --authenticationDatabase "{AuthenticationDB}"
+```
+=> 계정으로 접속하기 위해서는 인증정보를 가진 DB명을 명시글 해야한다.
