@@ -37,10 +37,10 @@ security:
 spring:
   data:
     mongodb:
-      username:
-      password:
-      authentication-database:
-      database:
-      host:
-      port: 
+      username: {ID}
+      password: {PASSWORD}
+      authentication-database: {계정인증 데이터베이스} 
+      database: {접근 데이터베이스}
+      host: {DB HOST}
+      port: {DB PORT}
 ```
