@@ -17,6 +17,7 @@ db.dropDatabase(); // 데이터베이스 제거
 => 계정으로 접속하기 위해서는 인증정보를 가진 DB명을 명시글 해야한다.
 
 ### 3. MongoDB Config에 인증 사용을 Enable로 변경
+[MongoConfiguration](https://docs.mongodb.com/manual/reference/configuration-options/)
 ```
 security:
   authorization: enabled
