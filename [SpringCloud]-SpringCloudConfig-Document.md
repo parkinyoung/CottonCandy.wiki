@@ -57,3 +57,7 @@ spring:
 2) profile : spring.active.profile
 3) label : spring.cloud.config.label
 
+### 5. Custom 백엔드 연결하기
+```java
+public class MongodbEnvironmentRepository implements EnvironmentRepository, Ordered { ... }
+```
