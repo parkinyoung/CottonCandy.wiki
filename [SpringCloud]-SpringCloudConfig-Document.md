@@ -60,7 +60,7 @@ spring:
 ### 5. Custom 백엔드 연결하기
 ```java
 public class MongodbEnvironmentRepository implements EnvironmentRepository, Ordered { 
-...	
+        ...	
         @Override public Environment findOne(String application, String profile, String label) {
 		String[] profiles = StringUtils.commaDelimitedListToStringArray(profile);
 		Environment environment = new Environment("mongo", profiles, "master", null, null);
