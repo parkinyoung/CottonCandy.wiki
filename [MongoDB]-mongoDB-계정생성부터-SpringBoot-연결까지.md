@@ -45,4 +45,5 @@ spring:
       port: {DB PORT}
 ```
 => Mongo 관련 기본 Configuration은 MongoPropertie.java에 설정되어있음/ MongoTemplete을 자동으로 생성
+=> Customizing 하게 만들고 싶다면, MongoTemplete을 Customizing한 값으로 @Bean으로 생성해주면됨.
 
