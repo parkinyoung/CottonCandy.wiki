@@ -33,3 +33,14 @@ security:
     <artifactId>spring-boot-starter-data-mongodb</artifactId>
   </dependency>
 ```
+```
+spring:
+  data:
+    mongodb:
+      username:
+      password:
+      authentication-database:
+      database:
+      host:
+      port: 
+```
