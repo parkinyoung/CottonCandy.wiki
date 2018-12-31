@@ -26,13 +26,15 @@ security:
 => 이걸 명시하지 않으면 인증하지 않은 사용자도 DB로 접근이 가능함
 
 ## MongoDB 스프링부트 연동
-### Dependency 추가 
+### 1. Dependency 추가 
 ```
   <dependency>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-data-mongodb</artifactId>
   </dependency>
 ```
+### 2. MongoTemplete 객체생성
+#### 1.1 SpringDataMongoDB 기본 객체 사용을 통한 MongoTemplete생성 
 ```
 spring:
   data:
@@ -45,5 +47,9 @@ spring:
       port: {DB PORT}
 ```
 => Mongo 관련 기본 Configuration은 MongoPropertie.java에 설정되어있음/ MongoTemplete을 자동으로 생성
-=> Customizing 하게 만들고 싶다면, MongoTemplete을 Customizing한 값으로 @Bean으로 생성해주면됨.
 
+#### 1.2 SpringDataMongoDB 커스텀 객체 사용을 통한 MongoTemplete생성
+```
+ public class MongoConfig extends AbstractMongoConfiguration { ... }
+```
+=> AbstractMongoConfiguration extends를 받고, override를 받아서 구현
