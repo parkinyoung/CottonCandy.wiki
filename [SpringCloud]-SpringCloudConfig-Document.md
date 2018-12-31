@@ -53,3 +53,7 @@ spring:
 /{label}/{application}-{profile}.properties
 ```
 => 이와같은 URL 경로로 사용하는 Properties파일과 값을 조회할수 있음
+1) application : spring.application.name, spring.cloud.config.name
+2) profile : spring.active.profile
+3) label : spring.cloud.config.label
+
