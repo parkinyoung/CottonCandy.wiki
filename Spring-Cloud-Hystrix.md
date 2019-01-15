@@ -1,0 +1,1 @@
+@Controller 에다가 Hystrix 붙이면 안되넹.. 왤까
