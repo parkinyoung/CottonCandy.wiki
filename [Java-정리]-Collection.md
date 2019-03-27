@@ -44,6 +44,7 @@ Thread-Safe하게 사용하고 싶으면 SyncArrayList? 를 사용
 ```
 1) HashMap
 해쉬값을 이용해서 순서없이 해쉬테이블에 저장함
+Key,Value에 null 허용함
 
 2) TreeMap
 데이터를 키값으로 정렬해서 저장함(이진검색트리)
@@ -51,5 +52,6 @@ Thread-Safe하게 사용하고 싶으면 SyncArrayList? 를 사용
 3) HashTable
 해쉬값을 이용해서 순서없이 해쉬테이블에 저장함
 API가 동기 함수로 구현되있음
+Key,Value에 null 허용하지 않음
 ```
 
