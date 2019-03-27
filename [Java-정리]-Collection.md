@@ -22,7 +22,7 @@ Q. List, Set, Map 인터페이스의 특징
 3) Vector
 ArrayList의 과거버전임
 API가 동기 함수로 구현되어있음
-Thread-Safe하게 사용하고 싶으면 SyncArrayList? 를 사용
+Thread-Safe하게 사용하고 싶으면 ConcurrentArrayList 를 사용
 
 4) Stack, Queue, Dequeue
 ```
@@ -53,5 +53,6 @@ Key,Value에 null 허용함
 해쉬값을 이용해서 순서없이 해쉬테이블에 저장함
 API가 동기 함수로 구현되있음
 Key,Value에 null 허용하지 않음
+동기화가 필요하다면 ConcurrentHashMap 사용
 ```
 
