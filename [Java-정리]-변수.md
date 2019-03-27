@@ -23,5 +23,5 @@ Q. 자바함수 종류<br>
 인스턴스 함수나 인스턴스 변수에 접근 불가
 생성자는 접근 가능
 
-Q. 객체와 primitiveType의 차이점
+Q. 객체와 primitiveType의 차이점<br>
 A. 객체는 읽기, 변경이 모두 가능하고(참조값복사) primitiveType은 읽기만 가능(값복사)
