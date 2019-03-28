@@ -7,3 +7,7 @@
 * 함수 안에 선언된 클래스
 4. 익명 클래스
 * 이름없이 구현부만 정의된 클래스
+
+### Comparable, Comparator
+1. Comparable : 비교대상이 되는 객체 내부에 구현된 정렬 기준으로 정렬
+2. Comparator : 기준을 Customizing 할수 있는 인터페이스
