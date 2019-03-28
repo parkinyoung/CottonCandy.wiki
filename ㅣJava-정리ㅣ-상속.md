@@ -18,6 +18,6 @@ Child child = parent
 Parent parent = new Child();
 Child child = (Child)parent;
 ```
-=> 생성된 인스턴스가 Child를 구현하고 있으므로 가능
-=> 변수에 담을 때, 실제로 담기는 인스턴스 형이 어떤 클래스를 구현했는가가 중요함
-=> 그래서 실제 인스턴스의 형을 알수 있도록 나온것이 instanceof
+=> 생성된 인스턴스가 Child를 구현하고 있으므로 가능<br>
+=> 변수에 담을 때, 실제로 담기는 인스턴스 형이 어떤 클래스를 구현했는가가 중요함<br>
+=> 그래서 실제 인스턴스의 형을 알수 있도록 나온것이 instanceof<br>
