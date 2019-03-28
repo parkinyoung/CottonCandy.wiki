@@ -11,3 +11,7 @@
 ### Comparable, Comparator
 1. Comparable : 비교대상이 되는 객체 내부에 구현된 정렬 기준으로 정렬
 2. Comparator : 기준을 Customizing 할수 있는 인터페이스
+
+### 포함관계와 상속관계
+1. A has B : A는 B를 포함하고 있다
+2. A is B : A는 B이다
