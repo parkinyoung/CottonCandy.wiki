@@ -25,3 +25,4 @@ Q. 접근자의 종류와 각 접근자 사용방법
 Q. 함께 사용할 경우, 에러나는 접근 제어자의 조합
 1) abstract + final 클래스 : abstract는 상속을 받아야하는 클래스를 의미, final은 상속을 못받게 하는 키워드이므로
 2) abstract + static 클래스 : abstract는 구현이 없어야하는데, static은 구현이 있어야한다
+3) abstract + private 클래스 : 
