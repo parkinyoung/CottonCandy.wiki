@@ -1,0 +1,23 @@
+Q. 다형성이란? <br>
+A. 여러형태로 나타낼수 있는 능력
+
+Q. 부모, 자식객체의 호환
+```java
+Child child = new Child()
+Parent parent = child
+```
+=> 참조멤버가 더 적은 부모객체에 자식객체를 담으려고 하므로 가능
+
+```java
+Parent parent = new Parent();
+Child child = parent
+```
+=> 참조멤버가 더 많은 자식객체에 부모객체를 담으려고 하므로 컴파일에러
+
+```java
+Parent parent = new Child();
+Child child = (Child)parent;
+```
+=> 생성된 인스턴스가 Child를 구현하고 있으므로 가능
+=> 변수에 담을 때, 실제로 담기는 인스턴스 형이 어떤 클래스를 구현했는가가 중요함
+=> 그래서 실제 인스턴스의 형을 알수 있도록 나온것이 instanceof
