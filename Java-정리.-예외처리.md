@@ -6,4 +6,4 @@ Q. 시점에 따른 에러의 종류
 3. 논리적 에러
 * 실행은 되지만 의도와 다르게 동작하는 에러
 
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiVuc334qPhAhXXc94KHU-bA0AQjRx6BAgBEAU&url=https%3A%2F%2Fcocomo.tistory.com%2F62&psig=AOvVaw1Vhjiaejcy3f7JqbSWEbTo&ust=1553825963967887)
+![](https://t1.daumcdn.net/cfile/tistory/25168E45576C872633)
