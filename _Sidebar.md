@@ -6,6 +6,7 @@
 * [[ㅣJava 정리ㅣ 예외처리]]
 * [[ㅣJava 정리ㅣ JVM 구조]]
 * [[ㅣJava 정리ㅣ 상속]]
+* [[ㅣJava 정리ㅣ 기타]]
 # 정리완료
 * [[ [MongoDB] mongoDB 계정생성부터 SpringBoot 연결까지 ]]
 * [[ [SpringCloud] SpringCloudConfig Document ]]
