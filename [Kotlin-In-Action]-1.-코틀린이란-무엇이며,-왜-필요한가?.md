@@ -60,7 +60,7 @@
 
 ## 1.5 코틀린 도구 사용
 ### 1.5.1 코틀린 코드 컴파일
-> kotlinc <소스파일 또는 디렉토리> -include-runtime -d <jar 이름>
-> java -jar <jar 이름>
+> * kotlinc <소스파일 또는 디렉토리> -include-runtime -d <jar 이름>
+> * java -jar <jar 이름>
 
-![](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiFusn-y7LnAhVBVN4KHWhaBMYQjRx6BAgBEAQ&url=https%3A%2F%2Fvelog.io%2F%40hyejineeee%2F-%25EC%25BD%2594%25ED%258B%2580%25EB%25A6%25B0-kotlin-%25EC%259D%2580-%25EB%25AC%25B4%25EC%2597%2587&psig=AOvVaw1oSa4LFMIpcmnt2GTCQGoz&ust=1580723442065568)
+![](https://images.velog.io/post-images/hyejineeee/6d8877a0-e3fa-11e9-96af-c59b887e2153/-.jpg)
