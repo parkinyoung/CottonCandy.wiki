@@ -66,3 +66,6 @@
 ![](https://images.velog.io/post-images/hyejineeee/6d8877a0-e3fa-11e9-96af-c59b887e2153/-.jpg)
 > 코틀린 런타임에는 코틀린 자체 표준 라이브러리 클래스와 코틀린에서 자바 API의 기능을 확장한 내용이 들어있음
 > 메이븐, 그래들을 사용하면 애플리케이션을 패키지 할때 알아서 코틀린 런타임을 포함시켜줌
+
+### 1.5.6 자바-코틀린 변환기
+> Code -> Convert Java File to Kotlin File
