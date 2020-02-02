@@ -64,3 +64,4 @@
 > * java -jar <jar 이름>
 
 ![](https://images.velog.io/post-images/hyejineeee/6d8877a0-e3fa-11e9-96af-c59b887e2153/-.jpg)
+> 코틀린 런타임에는 코틀린 자체 표준 라이브러리 클래스와 코틀린에서 자바 API의 기능을 확장한 내용이 들어있음
