@@ -45,4 +45,4 @@ person.isMarried = true
 ```
 1) 필드와 접근자를 한데 묶은 것
 2) val 로 선언한 프로퍼티는 읽기 전용(getter), var로 선언한 프로퍼티는 변경 가능(getter,setter)
-> * [Backing Field] : 프로퍼티의 값을 저장하기 위한 필드 (대부분의 프로퍼티들이 가지고 있음 / 매번계산해서 뱉는 getter/setter가 아니라면)
+> * [Backing Field] : 프로퍼티의 값을 저장하기 위한 필드 <br> (대부분의 프로퍼티들이 가지고 있음 / 매번계산해서 뱉는 getter/setter가 아니라면)
