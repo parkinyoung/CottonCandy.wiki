@@ -30,3 +30,19 @@ println("Hello, ${name}!!")
 => 뒤의 문자랑 하나의 변수처럼 생각할 수 있으므로 괄호를 붙이는 습관을 들이는 것이 좋음
 => ${} 표현하면 안에서 식을 사용할 수 의미
 ```
+## 2.2 클래스와 프로포티
+> * [값객체] : 코드가 없이 데이터만 저장하는 클래스 
+1) 코틀린은 간결하게 값객체를 표현할 수 있는 방식 제공
+2) 코틀린의 기본 가시성은 public 이므로 변경자를 생략해도 됨
+
+### 2.2.1 프로포티
+```kotlin
+person.getName()
+person.name
+person.isMarried() : 프로퍼티명이 is로 시작할 경우에 getter/setter 네이밍 참고
+person.setMarried(true)
+person.isMarried = true
+```
+1) 필드와 접근자를 한데 묶은 것
+2) val 로 선언한 프로퍼티는 읽기 전용(getter), var로 선언한 프로퍼티는 변경 가능(getter,setter)
+> * [Backing Field] : 프로퍼티의 값을 저장하기 위한 필드 (대부분의 프로퍼티들이 가지고 있음 / 매번계산해서 뱉는 getter/setter가 아니라면)
