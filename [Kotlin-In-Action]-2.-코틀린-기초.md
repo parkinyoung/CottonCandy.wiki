@@ -87,4 +87,25 @@ when(color) {
 ```
 3) import를 통해서 enum 이름 생략가능
 
+### 2.3.3 when과 임의의 객체를 함께 사용
+```kotlin
+import Color
+when(setOf(c1,c2)) {
+    setOf(RED, Black) -> "back"
+    setOf(Yellow, Green) -> "go"
+}
+```
+1) 상수사용만 가능한 switch 와는 다르게 when 에서는 임의의 객체를 허용 
+> * when문에 파라미터가 있으면 동등성 검사로 사용
+```kotlin
+import Color
+when {
+    c1 == c2 -> "back"
+    else -> "go"
+}
+```
+2) when의 조건문에 Boolean 식을 조건으로 사용할 수 있음
+> * when문에 파라미터를 생략하면 Boolean식으로 판단
 
+### 2.3.5 스마트 캐스트: 타입 검사와 타입 캐스트를 조합
+1) 자바에서는 Runtime에 코드에 의해서 casting이 되는데, 코틀린에서는 컴파일러에서 이미 casting할 형으로 바꿔버림
