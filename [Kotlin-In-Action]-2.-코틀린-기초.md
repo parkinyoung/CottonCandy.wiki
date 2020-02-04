@@ -61,4 +61,30 @@ class Rectangle(val height: Int, val width: Int) {
 1) 같은 패키지에 속해 있다면 다른 파일에서 정의한 선언일지라도 직접 사용할 수 있다
 2) 함수도 클래스와 동일하게 import해서 사용가능
 3) 임포트를 사용하게 되면, 패키지 안에 있는 클래스 + 최상위에 정의된 함수나 프로퍼티까지 모두 불러온다는 점에 유의
-4) 자바와는 다르게 폴더경로와 패키지가 영향받지 않는다
+4) 자바와는 다르게 폴더경로와 패키지가 영향받지 않는다 (하지만 폴더경로랑 패키지를 맞춰주는 것을 권유함)
+
+## 2.3 선택 표현과 처리: enum과 when
+### 2.3.1 enum 클래스 정의
+> * [소프트 키워드] : 특정 위치 앞에서만 키워드로 인지
+> * [에시] enum class AAA (class 앞에서만 enum 키워드로 인지됨)
+1) enum 에 function을 넣으려면 상수선언부에 ;을 넣어야함
+
+### 2.3.2 when으로 enum 클래스 다루기
+1) 자바의 switch 문과 비교해서 break 표시가 필요없음
+```kotlin
+when(color) {
+    Color.RED, Color.Black -> "back"
+    Color.Yellow -> "go"
+}
+```
+2) ','를 이용하여 여러개의 enum 값 표현가능
+```kotlin
+import Color
+when(color) {
+    RED, Black -> "back"
+    Yellow -> "go"
+}
+```
+3) import를 통해서 enum 이름 생략가능
+
+
