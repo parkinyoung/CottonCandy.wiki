@@ -140,3 +140,13 @@ val range = 100 downTo 1 step 2 // 100부터 1까지 -2씩 하면서 수열을 �
 val range = 1 until 10 // 오른쪽 끝을 포함하지 않는 구간 
 ```
 
+### 2.4.3 맵에 대한 이터레이션 
+```kotlin
+val range = 'A'..'F' //이런식으로 문자에서도 범위 적용이 가능
+binaryReps[c] = binary // = binaryReps.put(c,binary) 와 동일
+for((letter, binary) in binaryReps) { // 이런식으로 map을 pair로 표현할 수 있음(구조분해구문)
+    println("$letter=$binary") 
+} 
+```
+
+
