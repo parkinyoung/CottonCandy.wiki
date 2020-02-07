@@ -168,5 +168,6 @@ val isNotExist = c in 'a'..'z'
 > * 자바에서는 Checked Exception인 경우, 함수 선언 뒤에 throws IOException을 붙었어야했지만(Checked Exception은 자바에서는 명시적으로 표시해야하기 때문), 코틀린에서는 Checked Exception과 Unchecked Exception 을 구분하지 않는다
 > <br> 코틀린 컴파일 할때, Checked Exception이 있고 그 처리를 해주지 않더라도 무시해주는 듯하당(아직은 뇌피셜)
 
-
+### 2.5.2 try를 식으로 사용
+1) 코틀린의 try키워드도 식이므로 값을 대입할 수 있음
 
