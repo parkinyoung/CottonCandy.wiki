@@ -147,6 +147,25 @@ binaryReps[c] = binary // = binaryReps.put(c,binary) 와 동일
 for((letter, binary) in binaryReps) { // 이런식으로 map을 pair로 표현할 수 있음(구조분해구문)
     println("$letter=$binary") 
 } 
+val list = listOf("AAA","BBB","CCC")
+for((index, string) in list.withIndex()) { // 이런식으로 map을 pair로 표현할 수 있음(구조분해구문)
+    ...
+}
 ```
+
+### 2.4.4 in으로 컬렉션이나 범위의 원소 검사
+```kotlin
+val isExist = c in 'a'..'z'
+val isNotExist = c in 'a'..'z'
+```
+1) when 식에서 사용할 수 있다
+2) java.lang.Comparable 인터페이스를 구현한 클래스라면 범위내에 값이 속하는지 확인할 수 있음
+> * Comparable의 구현 함수를 이용해서 비교하는 객체가 사이에 속하는지 확인
+
+## 2.5 코틀린의 예외 처리
+1) throw Exception은 식(Nothing 이란 객체를 리턴함)임
+2) throws 절이 코드에 없음
+> * 자바에서는 Checked Exception인 경우, 함수 선언 뒤에 throws IOException을 붙었어야했지만(Checked Exception은 자바에서는 명시적으로 표시해야하기 때문), 코틀린에서는 Checked Exception과 Unchecked Exception 을 구분하지 않는다
+
 
 
