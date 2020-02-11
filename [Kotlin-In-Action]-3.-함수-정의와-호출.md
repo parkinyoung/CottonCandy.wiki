@@ -3,6 +3,7 @@
 ```kotlin
 public infix fun <A, B> A.to(that: B): Pair<A, B> = Pair(this, that)
 ```
+> * infix : 두개의 변수 가운데 오는 함수 // A to B 로 표현되는 방식, A.to(B)가 아니라
 1) to : A타입에 대한 확장함수로 Pair를 만들어서 return 해주는 함수
 ```kotlin
 >>> println(set.javaClass)
