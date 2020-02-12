@@ -1,7 +1,7 @@
 ### Const Val
 1) 파일의 최상위 레벨에서 선언이 가능
 2) Getter 가 생성되지 않음
-3) Primitive 타입만 들어 올 수 있으며, static 함수를 사용하지 못함 
+3) Primitive 타입 + String 타입만 들어 올 수 있으며, static 함수를 사용하지 못함 
 ```java
 public static final int AAA = 30; 
 ```
