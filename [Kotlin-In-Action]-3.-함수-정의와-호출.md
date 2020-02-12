@@ -48,3 +48,4 @@ public class JoinKt {
 > * 파일이름을 변경하고 싶다면, 파일의 맨 앞(패키지 이름 선언 이전에) @file:JvmName("fileName") 이런식으로 선언해주면 됨 
 
 #### 최상위 프로퍼티
+[[ [Kotlin In Action] [짜치기] Const Val 과 Val 의 차이점 ]]
