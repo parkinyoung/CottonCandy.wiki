@@ -71,4 +71,13 @@ fun [수신객체타입].lastChar(): Char = get(length - 1) // this 생략가능
 ```kotlin
 "12.345-6.A".split(".") // result : 빈배열
 ```
-> * 실제로 split 파라미터로 들어가는 타입은 regex의 String 타입인데, 파싱 구분값 String으로 헷갈리기 쉬움, 그래서 kotlin에서는 Regex타입을 따로 만들어 놓음
+> * 실제로 split 파라미터로 들어가는 타입은 regex의 String 타입인데, 파싱 구분값 String으로 헷갈리기 쉬움, 그래서 코틀린에서는 Regex타입을 따로 만들어 놓음
+
+### 3.5.2 정규식과 3중 따옴표로 묶은 문자열
+```kotlin
+"""////""".toRegex()
+val directory = path.substringBeforeLast("/") // result : 마지막 '/'의 앞부분 값
+val fullName = path.substringAfterLast("/")  // result : 마지막 '/'의 뒷부분 값
+```
+> * 코틀린에서는 정규식을 사용하지 않고도 문자열 파싱을 할 수 있도록 다양한 라이브러리를 사용함
+> * 3중 따옴표로 묶으면 문자를 이스케이프 할 필요가 없음
