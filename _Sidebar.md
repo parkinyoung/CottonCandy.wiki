@@ -15,3 +15,5 @@
 * [[ [Kotlin In Action] 3. 함수 정의와 호출 ]]
 # Spring Cloud
 * [[ [SpringCloud] SpringCloudConfig Document ]]
+# Scala
+* [[Scala]]
