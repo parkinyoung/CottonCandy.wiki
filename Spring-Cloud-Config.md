@@ -13,7 +13,9 @@ $ curl localhost:8888/foo/development
   {"name":"https://github.com/scratches/config-repo/foo.properties","source":{"foo":"bar"}}
 ]}
 ```
-The HTTP service has resources in the form:
+> * 기본적인 방식은 git clone을 받아서 spring config server를 초기화 시키는데 사용하고, spring config server는 데이터의 endpoint로 json 형태로 property를 제공합니다.
+
+* The HTTP service has resources in the form:
 ```
 /{application}/{profile}[/{label}]
 /{application}-{profile}.yml
