@@ -24,3 +24,12 @@ $ curl localhost:8888/foo/development
 /{label}/{application}-{profile}.properties
 ```
 > * application : spring.application.name / profile : spring.active.profile / label(optional) 
+* Spring Cloud Config 서버는 git 저장소에서 원격 클라이언트 구성을 가져옵니다.
+```
+spring:
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/spring-cloud-samples/config-repo
+```
