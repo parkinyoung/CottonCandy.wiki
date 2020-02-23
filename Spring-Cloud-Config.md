@@ -10,3 +10,4 @@ The HTTP service has resources in the form:
 /{application}-{profile}.properties
 /{label}/{application}-{profile}.properties
 ```
+> * application : spring.application.name / profile : spring.active.profile / label(optional) 
