@@ -17,3 +17,4 @@ Security.setProperty("crypto.policy", "unlimited");
 의 주석 처리 부분을 제거
 ```
 > * JDK 1.8_151 버전이상에서도 기본값이 unlimited이기는 하지만 파일로 JAR 파일을 다시 넣는 경우에는 Default값이 limited이므로, 안전을 위해서 설정을 해주는것이 좋다
+> * $JAVA_HOME/jre/lib/security/java.security 파일에 해당 값이 무슨의민지 설명되어 있음(참고)
