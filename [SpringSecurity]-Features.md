@@ -22,3 +22,6 @@ PasswordEncoder는 단방향 변환이므로 양방향에서는 사용할 수 �
 
 컴퓨터 성능의 발달에 의해서 암호 해쉬값이 더이상 시큐어하지않음을 알게됨
 => 적응형 단반향 검증(bcrypt, PBKDF2, scrypt, argon2) 사용, 리소스를 많이 사용하는 단점이 있음
+
+적응형 단방향 검증은 매번요청마다 확인해서 성능을 안좋게함. 유효성 검증 자원을 집중적으로 사용하여 보안을 확보함으로 성능을 더 좋게하는 방법이 없다.
+=> LongTermCredential을 (i.e. username and password) ShortTermCredential로 변경 (i.e. session, OAuth Token, etc)
