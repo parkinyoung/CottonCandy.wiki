@@ -1,19 +1,19 @@
-5. Features
+## 5. Features
 스프링 시큐리티는 인증, 인가, 공격상황에 대한 방어에 대한 포괄적인 지원을 제공한다. 
 간단하게 다른 라이브러리들을 통합적으로 사용할 수 있는 기능 제공한다.
 
-5.1 Authentication(인증)
+## 5.1 Authentication(인증)
 인증은 어떤 사용자가 어떤 리소스에 접근하려고 시도하는지 확인.
 일반적인 확인방법은 아이디 비밀번호가 있음.
 
-5.1.1 Authentication Support
+### 5.1.1 Authentication Support
 Servlet, WebFlux 두가지 지원
 
-5.1.2 Password Storage
+### 5.1.2 Password Storage
 PasswordEncoder 인터페이스 : 시큐어하게 비밀번호를 저장할 수 있게 도와줌
 PasswordEncoder는 단방향 변환이므로 양방향에서는 사용할 수 없음
 
-[Password Storage History]
+#### Password Storage History
 첨엔 걍 디비에 생 비밀번호를 저장, 디비 직접접근은 권한이 필요하므로 불가능. 
 => SQL Injection 같은 공격으로 대량의 비밀번호 노출.
 그래서 단방향 해쉬코드(SHA-256) 같은결로 변환 저장.
