@@ -90,8 +90,7 @@ ExceptionTranslationFilter
 FilterSecurityInterceptor
 SwitchUserFilter
 ```
-
-
-
-
+## 9.6. Handling Security Exceptions
+ExceptionTranslationFilter로 AccessDeniedException, AuthenticationException
+를 HttpResponse 
 
