@@ -92,5 +92,6 @@ SwitchUserFilter
 ```
 ## 9.6. Handling Security Exceptions
 ExceptionTranslationFilter로 AccessDeniedException, AuthenticationException
-를 HttpResponse 
+을 Custom HttpResponse로 변경해서 올릴수 있음
+![](https://docs.spring.io/spring-security/site/docs/5.3.3.BUILD-SNAPSHOT/reference/html5/images/servlet/architecture/exceptiontranslationfilter.png)
 
